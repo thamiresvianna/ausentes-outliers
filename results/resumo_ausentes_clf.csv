@@ -1,0 +1,241 @@
+dataset,mecanismo,taxa,estrategia,modelo,media,dp,n
+Breast Cancer (classificação),MAR,0.05,Exclusão,KNN,0.9563848272606265,0.013045794749154776,20
+Breast Cancer (classificação),MAR,0.05,Exclusão,Random Forest,0.9522312308324654,0.013759659823634784,20
+Breast Cancer (classificação),MAR,0.05,Exclusão,Regressão Logística,0.9715716187656225,0.011705082312181224,20
+Breast Cancer (classificação),MAR,0.05,Iterativa (MICE),KNN,0.9727778013969456,0.009335674816135552,20
+Breast Cancer (classificação),MAR,0.05,Iterativa (MICE),Random Forest,0.9647905974518748,0.011994134451868142,20
+Breast Cancer (classificação),MAR,0.05,Iterativa (MICE),Regressão Logística,0.9797907349248917,0.007990915017070352,20
+Breast Cancer (classificação),MAR,0.05,KNN,KNN,0.9710013135535345,0.011594574650678768,20
+Breast Cancer (classificação),MAR,0.05,KNN,Random Forest,0.9654605555881887,0.011622738056446992,20
+Breast Cancer (classificação),MAR,0.05,KNN,Regressão Logística,0.9795926168685632,0.010224730745073967,20
+Breast Cancer (classificação),MAR,0.05,Mediana,KNN,0.973019244023193,0.009981649243907485,20
+Breast Cancer (classificação),MAR,0.05,Mediana,Random Forest,0.9648757791287517,0.010850697345468934,20
+Breast Cancer (classificação),MAR,0.05,Mediana,Regressão Logística,0.9802190966698596,0.007835594437604333,20
+Breast Cancer (classificação),MAR,0.05,Média,KNN,0.9727678322718388,0.010163666608082971,20
+Breast Cancer (classificação),MAR,0.05,Média,Random Forest,0.9667370119582346,0.012702581575049627,20
+Breast Cancer (classificação),MAR,0.05,Média,Regressão Logística,0.979136029183549,0.009735953853935416,20
+Breast Cancer (classificação),MAR,0.1,Exclusão,KNN,0.8091637790127294,0.06200156531653963,20
+Breast Cancer (classificação),MAR,0.1,Exclusão,Random Forest,0.8666193106694131,0.06419091874079043,20
+Breast Cancer (classificação),MAR,0.1,Exclusão,Regressão Logística,0.9184854450924117,0.06743066839168589,20
+Breast Cancer (classificação),MAR,0.1,Iterativa (MICE),KNN,0.9727346107739917,0.009965969311035544,20
+Breast Cancer (classificação),MAR,0.1,Iterativa (MICE),Random Forest,0.9658699296734954,0.01113635806508798,20
+Breast Cancer (classificação),MAR,0.1,Iterativa (MICE),Regressão Logística,0.9793229670624315,0.009439868169192815,20
+Breast Cancer (classificação),MAR,0.1,KNN,KNN,0.9696174504400444,0.012598967456514827,20
+Breast Cancer (classificação),MAR,0.1,KNN,Random Forest,0.9669346087456914,0.011254710887682479,20
+Breast Cancer (classificação),MAR,0.1,KNN,Regressão Logística,0.9779578992769504,0.009915800675022202,20
+Breast Cancer (classificação),MAR,0.1,Mediana,KNN,0.9720505437723228,0.009289105532721154,20
+Breast Cancer (classificação),MAR,0.1,Mediana,Random Forest,0.9648396636490519,0.011735865796808121,20
+Breast Cancer (classificação),MAR,0.1,Mediana,Regressão Logística,0.9789099144897468,0.009195834394432119,20
+Breast Cancer (classificação),MAR,0.1,Média,KNN,0.9733987604164737,0.008912778611501809,20
+Breast Cancer (classificação),MAR,0.1,Média,Random Forest,0.9657916143330819,0.012038333695834225,20
+Breast Cancer (classificação),MAR,0.1,Média,Regressão Logística,0.9811832979212015,0.009567528118688527,20
+Breast Cancer (classificação),MAR,0.2,Exclusão,KNN,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MAR,0.2,Exclusão,Random Forest,0.7745772080518551,0.012971504953724941,20
+Breast Cancer (classificação),MAR,0.2,Exclusão,Regressão Logística,0.8310270110347254,0.08665069585649929,20
+Breast Cancer (classificação),MAR,0.2,Iterativa (MICE),KNN,0.9727276118379111,0.011861867358085962,20
+Breast Cancer (classificação),MAR,0.2,Iterativa (MICE),Random Forest,0.9659817269471318,0.01278819101597436,20
+Breast Cancer (classificação),MAR,0.2,Iterativa (MICE),Regressão Logística,0.9793799909101543,0.009016491272838786,20
+Breast Cancer (classificação),MAR,0.2,KNN,KNN,0.9676420724456041,0.009621230187850102,20
+Breast Cancer (classificação),MAR,0.2,KNN,Random Forest,0.9644461237379043,0.011256265039367237,20
+Breast Cancer (classificação),MAR,0.2,KNN,Regressão Logística,0.9771716707830389,0.01000420534441427,20
+Breast Cancer (classificação),MAR,0.2,Mediana,KNN,0.9729862641450614,0.012314702687845664,20
+Breast Cancer (classificação),MAR,0.2,Mediana,Random Forest,0.9605323059128631,0.012845390782626444,20
+Breast Cancer (classificação),MAR,0.2,Mediana,Regressão Logística,0.97187568735684,0.010032699972442336,20
+Breast Cancer (classificação),MAR,0.2,Média,KNN,0.9711446806108212,0.01253483254170255,20
+Breast Cancer (classificação),MAR,0.2,Média,Random Forest,0.9667480166813842,0.010554896749229277,20
+Breast Cancer (classificação),MAR,0.2,Média,Regressão Logística,0.9784845618367133,0.007054233659546994,20
+Breast Cancer (classificação),MAR,0.3,Exclusão,KNN,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MAR,0.3,Exclusão,Random Forest,0.7711868859222573,0.003593744037093699,20
+Breast Cancer (classificação),MAR,0.3,Exclusão,Regressão Logística,0.7943985116921641,0.06111251334901797,20
+Breast Cancer (classificação),MAR,0.3,Iterativa (MICE),KNN,0.9707102859652113,0.011764758683831048,20
+Breast Cancer (classificação),MAR,0.3,Iterativa (MICE),Random Forest,0.9648402330188537,0.011249196920216668,20
+Breast Cancer (classificação),MAR,0.3,Iterativa (MICE),Regressão Logística,0.9761859258674868,0.008934119966143083,20
+Breast Cancer (classificação),MAR,0.3,KNN,KNN,0.9645673119948599,0.012529706250672824,20
+Breast Cancer (classificação),MAR,0.3,KNN,Random Forest,0.9631480371031962,0.011853528033134423,20
+Breast Cancer (classificação),MAR,0.3,KNN,Regressão Logística,0.9736150262297558,0.011844448655785482,20
+Breast Cancer (classificação),MAR,0.3,Mediana,KNN,0.9684539767971005,0.007636928629955785,20
+Breast Cancer (classificação),MAR,0.3,Mediana,Random Forest,0.9615423901219561,0.008926619137818175,20
+Breast Cancer (classificação),MAR,0.3,Mediana,Regressão Logística,0.964838232641226,0.011326771887503908,20
+Breast Cancer (classificação),MAR,0.3,Média,KNN,0.9695354880972873,0.009099921254365926,20
+Breast Cancer (classificação),MAR,0.3,Média,Random Forest,0.9650465583175665,0.01036898621372071,20
+Breast Cancer (classificação),MAR,0.3,Média,Regressão Logística,0.9726387798882195,0.009681291241769698,20
+Breast Cancer (classificação),MAR,0.4,Exclusão,KNN,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MAR,0.4,Exclusão,Random Forest,0.7706331993228945,0.003796962657519211,20
+Breast Cancer (classificação),MAR,0.4,Exclusão,Regressão Logística,0.7769082600339023,0.028670968020471057,20
+Breast Cancer (classificação),MAR,0.4,Iterativa (MICE),KNN,0.968818847834986,0.011301879377295458,20
+Breast Cancer (classificação),MAR,0.4,Iterativa (MICE),Random Forest,0.9634387696077171,0.008191320273377718,20
+Breast Cancer (classificação),MAR,0.4,Iterativa (MICE),Regressão Logística,0.9771848385904682,0.009272406709487565,20
+Breast Cancer (classificação),MAR,0.4,KNN,KNN,0.9576735283599804,0.010431750481296716,20
+Breast Cancer (classificação),MAR,0.4,KNN,Random Forest,0.9613773541506017,0.010518805536919078,20
+Breast Cancer (classificação),MAR,0.4,KNN,Regressão Logística,0.9703966574136038,0.010640321710627737,20
+Breast Cancer (classificação),MAR,0.4,Mediana,KNN,0.9654037711276873,0.00788986605551474,20
+Breast Cancer (classificação),MAR,0.4,Mediana,Random Forest,0.9635078575987828,0.00773800801748793,20
+Breast Cancer (classificação),MAR,0.4,Mediana,Regressão Logística,0.948216966188783,0.012251821094889615,20
+Breast Cancer (classificação),MAR,0.4,Média,KNN,0.9668344070073381,0.01077919941320931,20
+Breast Cancer (classificação),MAR,0.4,Média,Random Forest,0.9627248436572433,0.009955907687370336,20
+Breast Cancer (classificação),MAR,0.4,Média,Regressão Logística,0.9652902891177677,0.009837797438441131,20
+Breast Cancer (classificação),MCAR,0.05,Exclusão,KNN,0.9549817135957472,0.01502944644048289,20
+Breast Cancer (classificação),MCAR,0.05,Exclusão,Random Forest,0.9536658105714532,0.014429890776510747,20
+Breast Cancer (classificação),MCAR,0.05,Exclusão,Regressão Logística,0.9720788824625017,0.010545112804629633,20
+Breast Cancer (classificação),MCAR,0.05,Iterativa (MICE),KNN,0.97368463360948,0.009748205468570583,20
+Breast Cancer (classificação),MCAR,0.05,Iterativa (MICE),Random Forest,0.9650048406294529,0.011645335113455862,20
+Breast Cancer (classificação),MCAR,0.05,Iterativa (MICE),Regressão Logística,0.980250038314282,0.008754558895230385,20
+Breast Cancer (classificação),MCAR,0.05,KNN,KNN,0.9720885030691522,0.010401056197315068,20
+Breast Cancer (classificação),MCAR,0.05,KNN,Random Forest,0.9671419335867013,0.011960753118797702,20
+Breast Cancer (classificação),MCAR,0.05,KNN,Regressão Logística,0.9791377924022177,0.009099560504157002,20
+Breast Cancer (classificação),MCAR,0.05,Mediana,KNN,0.9729765193992546,0.010463107534904674,20
+Breast Cancer (classificação),MCAR,0.05,Mediana,Random Forest,0.9628668346303109,0.013485577875769744,20
+Breast Cancer (classificação),MCAR,0.05,Mediana,Regressão Logística,0.9779078069665568,0.008594753103534252,20
+Breast Cancer (classificação),MCAR,0.05,Média,KNN,0.9734522287604881,0.010242728042698662,20
+Breast Cancer (classificação),MCAR,0.05,Média,Random Forest,0.964484840697897,0.012353543889254774,20
+Breast Cancer (classificação),MCAR,0.05,Média,Regressão Logística,0.978920570570107,0.00993272323032648,20
+Breast Cancer (classificação),MCAR,0.1,Exclusão,KNN,0.8952796779299567,0.0625140980921937,20
+Breast Cancer (classificação),MCAR,0.1,Exclusão,Random Forest,0.9178741851106054,0.055505517325266686,20
+Breast Cancer (classificação),MCAR,0.1,Exclusão,Regressão Logística,0.9309300228630685,0.05711229532736868,20
+Breast Cancer (classificação),MCAR,0.1,Iterativa (MICE),KNN,0.9720780424192231,0.010228161475693144,20
+Breast Cancer (classificação),MCAR,0.1,Iterativa (MICE),Random Forest,0.9670738231675143,0.010610182972287349,20
+Breast Cancer (classificação),MCAR,0.1,Iterativa (MICE),Regressão Logística,0.9795803220068535,0.007853259869414028,20
+Breast Cancer (classificação),MCAR,0.1,KNN,KNN,0.9702079511928157,0.010315216059066738,20
+Breast Cancer (classificação),MCAR,0.1,KNN,Random Forest,0.9657468563367274,0.011101432555963362,20
+Breast Cancer (classificação),MCAR,0.1,KNN,Regressão Logística,0.979091284090812,0.01064870965729466,20
+Breast Cancer (classificação),MCAR,0.1,Mediana,KNN,0.9706210173556657,0.01049513528464225,20
+Breast Cancer (classificação),MCAR,0.1,Mediana,Random Forest,0.9636861662698617,0.01272989877561419,20
+Breast Cancer (classificação),MCAR,0.1,Mediana,Regressão Logística,0.9794973468257957,0.00951387398321372,20
+Breast Cancer (classificação),MCAR,0.1,Média,KNN,0.9699716048244398,0.011740105041698319,20
+Breast Cancer (classificação),MCAR,0.1,Média,Random Forest,0.9623782325981765,0.014226975262881475,20
+Breast Cancer (classificação),MCAR,0.1,Média,Regressão Logística,0.9784605651629148,0.01026578856051205,20
+Breast Cancer (classificação),MCAR,0.2,Exclusão,KNN,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MCAR,0.2,Exclusão,Random Forest,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MCAR,0.2,Exclusão,Regressão Logística,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MCAR,0.2,Iterativa (MICE),KNN,0.9709336505658304,0.009806397946253353,20
+Breast Cancer (classificação),MCAR,0.2,Iterativa (MICE),Random Forest,0.9659330589234145,0.01116209493518248,20
+Breast Cancer (classificação),MCAR,0.2,Iterativa (MICE),Regressão Logística,0.9786955493072688,0.009122128016519125,20
+Breast Cancer (classificação),MCAR,0.2,KNN,KNN,0.9651988681912671,0.012007970966653991,20
+Breast Cancer (classificação),MCAR,0.2,KNN,Random Forest,0.9631175704721369,0.011909273000185325,20
+Breast Cancer (classificação),MCAR,0.2,KNN,Regressão Logística,0.9776777060437032,0.009380330231020277,20
+Breast Cancer (classificação),MCAR,0.2,Mediana,KNN,0.9711135923505145,0.009202635988653687,20
+Breast Cancer (classificação),MCAR,0.2,Mediana,Random Forest,0.9613465041720769,0.012749319837306351,20
+Breast Cancer (classificação),MCAR,0.2,Mediana,Regressão Logística,0.9770366910950541,0.009135050819057178,20
+Breast Cancer (classificação),MCAR,0.2,Média,KNN,0.9699855368875536,0.010567991095121798,20
+Breast Cancer (classificação),MCAR,0.2,Média,Random Forest,0.9609868168393533,0.012733859333696093,20
+Breast Cancer (classificação),MCAR,0.2,Média,Regressão Logística,0.9782323586642159,0.009179612487265554,20
+Breast Cancer (classificação),MCAR,0.3,Exclusão,KNN,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MCAR,0.3,Exclusão,Random Forest,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MCAR,0.3,Exclusão,Regressão Logística,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MCAR,0.3,Iterativa (MICE),KNN,0.9711730946424222,0.010994680159209142,20
+Breast Cancer (classificação),MCAR,0.3,Iterativa (MICE),Random Forest,0.9655741943569114,0.010718075334431842,20
+Breast Cancer (classificação),MCAR,0.3,Iterativa (MICE),Regressão Logística,0.9816586574062731,0.008030851328417495,20
+Breast Cancer (classificação),MCAR,0.3,KNN,KNN,0.966365929813864,0.011914680157096805,20
+Breast Cancer (classificação),MCAR,0.3,KNN,Random Forest,0.9604799207949458,0.009638138865346596,20
+Breast Cancer (classificação),MCAR,0.3,KNN,Regressão Logística,0.9776235551029757,0.0095652776931157,20
+Breast Cancer (classificação),MCAR,0.3,Mediana,KNN,0.9712304604713349,0.011399569192402325,20
+Breast Cancer (classificação),MCAR,0.3,Mediana,Random Forest,0.9598316628500667,0.010612215709164787,20
+Breast Cancer (classificação),MCAR,0.3,Mediana,Regressão Logística,0.9725963223493528,0.008774909006475977,20
+Breast Cancer (classificação),MCAR,0.3,Média,KNN,0.9692234606194216,0.01061366609406234,20
+Breast Cancer (classificação),MCAR,0.3,Média,Random Forest,0.9601355686320361,0.012918446023284685,20
+Breast Cancer (classificação),MCAR,0.3,Média,Regressão Logística,0.9805235858254573,0.007412469998334269,20
+Breast Cancer (classificação),MCAR,0.4,Exclusão,KNN,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MCAR,0.4,Exclusão,Random Forest,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MCAR,0.4,Exclusão,Regressão Logística,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MCAR,0.4,Iterativa (MICE),KNN,0.9713581776222672,0.00901417700291774,20
+Breast Cancer (classificação),MCAR,0.4,Iterativa (MICE),Random Forest,0.9645873667451262,0.014037448548034638,20
+Breast Cancer (classificação),MCAR,0.4,Iterativa (MICE),Regressão Logística,0.9796089222676377,0.009900371500031466,20
+Breast Cancer (classificação),MCAR,0.4,KNN,KNN,0.9663391605313192,0.013451627936003584,20
+Breast Cancer (classificação),MCAR,0.4,KNN,Random Forest,0.9593675487028259,0.014036905174198372,20
+Breast Cancer (classificação),MCAR,0.4,KNN,Regressão Logística,0.9720675107159515,0.009747981600922322,20
+Breast Cancer (classificação),MCAR,0.4,Mediana,KNN,0.9702765567486002,0.01185934741702764,20
+Breast Cancer (classificação),MCAR,0.4,Mediana,Random Forest,0.9569220874269029,0.011520180183392256,20
+Breast Cancer (classificação),MCAR,0.4,Mediana,Regressão Logística,0.9661892140974382,0.010907132645874935,20
+Breast Cancer (classificação),MCAR,0.4,Média,KNN,0.9687048928500767,0.01253438606981344,20
+Breast Cancer (classificação),MCAR,0.4,Média,Random Forest,0.9559352998938679,0.01316039233674325,20
+Breast Cancer (classificação),MCAR,0.4,Média,Regressão Logística,0.9754246281063408,0.010043972760512656,20
+Breast Cancer (classificação),MNAR,0.05,Exclusão,KNN,0.9491326370284525,0.021607678901129967,20
+Breast Cancer (classificação),MNAR,0.05,Exclusão,Random Forest,0.9471932373903252,0.017831472673186296,20
+Breast Cancer (classificação),MNAR,0.05,Exclusão,Regressão Logística,0.963410114847522,0.014204835976352212,20
+Breast Cancer (classificação),MNAR,0.05,Iterativa (MICE),KNN,0.9725161071575608,0.010319527121331638,20
+Breast Cancer (classificação),MNAR,0.05,Iterativa (MICE),Random Forest,0.9673176227656481,0.012087209970578881,20
+Breast Cancer (classificação),MNAR,0.05,Iterativa (MICE),Regressão Logística,0.9793473861247881,0.00852592949275201,20
+Breast Cancer (classificação),MNAR,0.05,KNN,KNN,0.9720297964796842,0.00988169824866198,20
+Breast Cancer (classificação),MNAR,0.05,KNN,Random Forest,0.9674625452387101,0.011261061799423976,20
+Breast Cancer (classificação),MNAR,0.05,KNN,Regressão Logística,0.9801803824113104,0.007406955295785446,20
+Breast Cancer (classificação),MNAR,0.05,Mediana,KNN,0.9731847100188336,0.009995348291514309,20
+Breast Cancer (classificação),MNAR,0.05,Mediana,Random Forest,0.9646145084155882,0.012469885545508244,20
+Breast Cancer (classificação),MNAR,0.05,Mediana,Regressão Logística,0.9806433065454477,0.007471234670231728,20
+Breast Cancer (classificação),MNAR,0.05,Média,KNN,0.9729578855417452,0.009993432138377148,20
+Breast Cancer (classificação),MNAR,0.05,Média,Random Forest,0.9657301097555931,0.010029924926193711,20
+Breast Cancer (classificação),MNAR,0.05,Média,Regressão Logística,0.9806672257292863,0.007779240121714372,20
+Breast Cancer (classificação),MNAR,0.1,Exclusão,KNN,0.8008218141498226,0.06258966778785631,20
+Breast Cancer (classificação),MNAR,0.1,Exclusão,Random Forest,0.858704204206194,0.0711986305727112,20
+Breast Cancer (classificação),MNAR,0.1,Exclusão,Regressão Logística,0.8888933863831362,0.07413060495611898,20
+Breast Cancer (classificação),MNAR,0.1,Iterativa (MICE),KNN,0.974082484618435,0.009120540871542552,20
+Breast Cancer (classificação),MNAR,0.1,Iterativa (MICE),Random Forest,0.9662482514574575,0.01149576993096368,20
+Breast Cancer (classificação),MNAR,0.1,Iterativa (MICE),Regressão Logística,0.9814301833433638,0.007832500755851303,20
+Breast Cancer (classificação),MNAR,0.1,KNN,KNN,0.9711845690655645,0.010634496943471804,20
+Breast Cancer (classificação),MNAR,0.1,KNN,Random Forest,0.9654954216719671,0.0121458586070176,20
+Breast Cancer (classificação),MNAR,0.1,KNN,Regressão Logística,0.9785687887466225,0.010147854775594966,20
+Breast Cancer (classificação),MNAR,0.1,Mediana,KNN,0.9703052562173712,0.010245775731008927,20
+Breast Cancer (classificação),MNAR,0.1,Mediana,Random Forest,0.961724492440975,0.013084057920170955,20
+Breast Cancer (classificação),MNAR,0.1,Mediana,Regressão Logística,0.9753278260072313,0.008625934753375636,20
+Breast Cancer (classificação),MNAR,0.1,Média,KNN,0.972288074845804,0.01027519377049425,20
+Breast Cancer (classificação),MNAR,0.1,Média,Random Forest,0.9651067233525982,0.012172932263328036,20
+Breast Cancer (classificação),MNAR,0.1,Média,Regressão Logística,0.9785050851920672,0.010675664254427071,20
+Breast Cancer (classificação),MNAR,0.2,Exclusão,KNN,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MNAR,0.2,Exclusão,Random Forest,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MNAR,0.2,Exclusão,Regressão Logística,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MNAR,0.2,Iterativa (MICE),KNN,0.9701652298462534,0.01009592420450449,20
+Breast Cancer (classificação),MNAR,0.2,Iterativa (MICE),Random Forest,0.9665679266538445,0.011254356574358483,20
+Breast Cancer (classificação),MNAR,0.2,Iterativa (MICE),Regressão Logística,0.9790565728763813,0.00876263038818483,20
+Breast Cancer (classificação),MNAR,0.2,KNN,KNN,0.9683614061196228,0.010890963083133911,20
+Breast Cancer (classificação),MNAR,0.2,KNN,Random Forest,0.9608123664955424,0.012995494536481085,20
+Breast Cancer (classificação),MNAR,0.2,KNN,Regressão Logística,0.9745174687561697,0.01176143493720427,20
+Breast Cancer (classificação),MNAR,0.2,Mediana,KNN,0.9708104842547964,0.010927417737051132,20
+Breast Cancer (classificação),MNAR,0.2,Mediana,Random Forest,0.9584757064440506,0.011266880958090142,20
+Breast Cancer (classificação),MNAR,0.2,Mediana,Regressão Logística,0.962908159592698,0.0114690255579021,20
+Breast Cancer (classificação),MNAR,0.2,Média,KNN,0.9720806789239665,0.01070435928491888,20
+Breast Cancer (classificação),MNAR,0.2,Média,Random Forest,0.9639131205027723,0.011486373492089651,20
+Breast Cancer (classificação),MNAR,0.2,Média,Regressão Logística,0.9732955716715518,0.00978414814409485,20
+Breast Cancer (classificação),MNAR,0.3,Exclusão,KNN,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MNAR,0.3,Exclusão,Random Forest,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MNAR,0.3,Exclusão,Regressão Logística,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MNAR,0.3,Iterativa (MICE),KNN,0.9695377375368389,0.010833988019312705,20
+Breast Cancer (classificação),MNAR,0.3,Iterativa (MICE),Random Forest,0.9675456220499734,0.012711662095030104,20
+Breast Cancer (classificação),MNAR,0.3,Iterativa (MICE),Regressão Logística,0.975194453543083,0.010165418936345197,20
+Breast Cancer (classificação),MNAR,0.3,KNN,KNN,0.9620571380354941,0.01280190685992693,20
+Breast Cancer (classificação),MNAR,0.3,KNN,Random Forest,0.9572169298320846,0.01105604171719248,20
+Breast Cancer (classificação),MNAR,0.3,KNN,Regressão Logística,0.9713792607547361,0.012306548353981487,20
+Breast Cancer (classificação),MNAR,0.3,Mediana,KNN,0.9638648149846107,0.015164539444572852,20
+Breast Cancer (classificação),MNAR,0.3,Mediana,Random Forest,0.952320300925523,0.012345461324754512,20
+Breast Cancer (classificação),MNAR,0.3,Mediana,Regressão Logística,0.9305075968090586,0.01711140829583741,20
+Breast Cancer (classificação),MNAR,0.3,Média,KNN,0.9663262976435023,0.011703785272580248,20
+Breast Cancer (classificação),MNAR,0.3,Média,Random Forest,0.964157219868427,0.01288523133287287,20
+Breast Cancer (classificação),MNAR,0.3,Média,Regressão Logística,0.960118695462104,0.01119412654676531,20
+Breast Cancer (classificação),MNAR,0.4,Exclusão,KNN,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MNAR,0.4,Exclusão,Random Forest,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MNAR,0.4,Exclusão,Regressão Logística,0.7697841726618705,0.0,20
+Breast Cancer (classificação),MNAR,0.4,Iterativa (MICE),KNN,0.9650657405718958,0.010175987459234434,20
+Breast Cancer (classificação),MNAR,0.4,Iterativa (MICE),Random Forest,0.9627166410923396,0.010667954233527475,20
+Breast Cancer (classificação),MNAR,0.4,Iterativa (MICE),Regressão Logística,0.9674493341963203,0.0128475536077044,20
+Breast Cancer (classificação),MNAR,0.4,KNN,KNN,0.957107413203303,0.012332394136890277,20
+Breast Cancer (classificação),MNAR,0.4,KNN,Random Forest,0.9601866797811107,0.008852327964875515,20
+Breast Cancer (classificação),MNAR,0.4,KNN,Regressão Logística,0.9662105191820866,0.01241089473973672,20
+Breast Cancer (classificação),MNAR,0.4,Mediana,KNN,0.9533353401343915,0.013691923288962715,20
+Breast Cancer (classificação),MNAR,0.4,Mediana,Random Forest,0.9527721513234422,0.011384884632675344,20
+Breast Cancer (classificação),MNAR,0.4,Mediana,Regressão Logística,0.8603937774259229,0.023444947492582406,20
+Breast Cancer (classificação),MNAR,0.4,Média,KNN,0.9588485215070893,0.011518374936404386,20
+Breast Cancer (classificação),MNAR,0.4,Média,Random Forest,0.9578927426937767,0.011811587073998287,20
+Breast Cancer (classificação),MNAR,0.4,Média,Regressão Logística,0.9119869887494237,0.017414143750224008,20
+Breast Cancer (classificação),Sem ausentes,0.0,Exclusão,KNN,0.972765408826217,0.009694819513724057,20
+Breast Cancer (classificação),Sem ausentes,0.0,Exclusão,Random Forest,0.9661792090267014,0.011863255420216523,20
+Breast Cancer (classificação),Sem ausentes,0.0,Exclusão,Regressão Logística,0.9795942867870094,0.00923558228882551,20
+Breast Cancer (classificação),Sem ausentes,0.0,Iterativa (MICE),KNN,0.972765408826217,0.009694819513724057,20
+Breast Cancer (classificação),Sem ausentes,0.0,Iterativa (MICE),Random Forest,0.9661792090267014,0.011863255420216523,20
+Breast Cancer (classificação),Sem ausentes,0.0,Iterativa (MICE),Regressão Logística,0.9795942867870094,0.00923558228882551,20
+Breast Cancer (classificação),Sem ausentes,0.0,KNN,KNN,0.972765408826217,0.009694819513724057,20
+Breast Cancer (classificação),Sem ausentes,0.0,KNN,Random Forest,0.9661792090267014,0.011863255420216523,20
+Breast Cancer (classificação),Sem ausentes,0.0,KNN,Regressão Logística,0.9795942867870094,0.00923558228882551,20
+Breast Cancer (classificação),Sem ausentes,0.0,Mediana,KNN,0.972765408826217,0.009694819513724057,20
+Breast Cancer (classificação),Sem ausentes,0.0,Mediana,Random Forest,0.9661792090267014,0.011863255420216523,20
+Breast Cancer (classificação),Sem ausentes,0.0,Mediana,Regressão Logística,0.9795942867870094,0.00923558228882551,20
+Breast Cancer (classificação),Sem ausentes,0.0,Média,KNN,0.972765408826217,0.009694819513724057,20
+Breast Cancer (classificação),Sem ausentes,0.0,Média,Random Forest,0.9661792090267014,0.011863255420216523,20
+Breast Cancer (classificação),Sem ausentes,0.0,Média,Regressão Logística,0.9795942867870094,0.00923558228882551,20

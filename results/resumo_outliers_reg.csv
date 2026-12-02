@@ -1,0 +1,73 @@
+dataset,taxa,estrategia,modelo,media,dp,n
+Diabetes (regressão),0.0,IQR (remoção),KNN,60.84055385262734,4.004063941125994,20
+Diabetes (regressão),0.0,IQR (remoção),Random Forest,58.31555236387121,2.510745048158099,20
+Diabetes (regressão),0.0,IQR (remoção),Regressão Linear,55.15925677871153,2.3761370912881024,20
+Diabetes (regressão),0.0,Isolation Forest,KNN,60.80944762594538,3.6468086061993437,20
+Diabetes (regressão),0.0,Isolation Forest,Random Forest,58.43160002570247,2.866934914774289,20
+Diabetes (regressão),0.0,Isolation Forest,Regressão Linear,55.46704144742644,2.620753235079407,20
+Diabetes (regressão),0.0,Nenhum,KNN,60.87131089078368,3.5472020757002656,20
+Diabetes (regressão),0.0,Nenhum,Random Forest,58.011052526175185,2.66649987062391,20
+Diabetes (regressão),0.0,Nenhum,Regressão Linear,54.87134367707241,2.2903793563841135,20
+Diabetes (regressão),0.0,RobustScaler,KNN,60.44449345413557,3.368516296473099,20
+Diabetes (regressão),0.0,RobustScaler,Random Forest,57.985615378752584,2.6358938934138916,20
+Diabetes (regressão),0.0,RobustScaler,Regressão Linear,54.871343677072424,2.2903793563841144,20
+Diabetes (regressão),0.0,Winsorização,KNN,60.82513481908671,3.3303197253375507,20
+Diabetes (regressão),0.0,Winsorização,Random Forest,57.99801112718812,2.6843702718863076,20
+Diabetes (regressão),0.0,Winsorização,Regressão Linear,54.885473163833126,2.2255527385216194,20
+Diabetes (regressão),0.0,Z-score (remoção),KNN,60.86724610234627,3.466295177089292,20
+Diabetes (regressão),0.0,Z-score (remoção),Random Forest,57.961506707491424,2.726139863191521,20
+Diabetes (regressão),0.0,Z-score (remoção),Regressão Linear,54.97255328143963,2.228158947634267,20
+Diabetes (regressão),0.05,IQR (remoção),KNN,60.99052687799631,3.957949669878115,20
+Diabetes (regressão),0.05,IQR (remoção),Random Forest,57.859788924303686,2.873434715350466,20
+Diabetes (regressão),0.05,IQR (remoção),Regressão Linear,55.17363825679299,2.193122982136671,20
+Diabetes (regressão),0.05,Isolation Forest,KNN,60.64826186012948,3.6264672916035328,20
+Diabetes (regressão),0.05,Isolation Forest,Random Forest,57.934798195136224,2.743585728550737,20
+Diabetes (regressão),0.05,Isolation Forest,Regressão Linear,54.882495004826225,2.1870713871003957,20
+Diabetes (regressão),0.05,Nenhum,KNN,60.81500595878161,3.282354016718536,20
+Diabetes (regressão),0.05,Nenhum,Random Forest,57.949373268017624,2.78489506948806,20
+Diabetes (regressão),0.05,Nenhum,Regressão Linear,56.57146020527299,3.405920990055885,20
+Diabetes (regressão),0.05,RobustScaler,KNN,60.38469246401659,3.542268741802095,20
+Diabetes (regressão),0.05,RobustScaler,Random Forest,57.94382832899828,2.7993244790922547,20
+Diabetes (regressão),0.05,RobustScaler,Regressão Linear,56.57146020527299,3.40592099005588,20
+Diabetes (regressão),0.05,Winsorização,KNN,60.959638178331,3.5380125292260205,20
+Diabetes (regressão),0.05,Winsorização,Random Forest,57.913336290554966,2.8304594800710903,20
+Diabetes (regressão),0.05,Winsorização,Regressão Linear,54.89596623765643,2.518076790603774,20
+Diabetes (regressão),0.05,Z-score (remoção),KNN,60.678653986694904,3.6165214680506486,20
+Diabetes (regressão),0.05,Z-score (remoção),Random Forest,58.25679221178111,2.956811856895667,20
+Diabetes (regressão),0.05,Z-score (remoção),Regressão Linear,54.939316104821806,2.1489260102172083,20
+Diabetes (regressão),0.1,IQR (remoção),KNN,60.64838125993265,3.3887428847553127,20
+Diabetes (regressão),0.1,IQR (remoção),Random Forest,58.39473039240308,3.08691726540653,20
+Diabetes (regressão),0.1,IQR (remoção),Regressão Linear,54.98680982291406,2.4062792045239236,20
+Diabetes (regressão),0.1,Isolation Forest,KNN,60.47857483686952,3.51331696663998,20
+Diabetes (regressão),0.1,Isolation Forest,Random Forest,58.245185925723284,3.1119190189852275,20
+Diabetes (regressão),0.1,Isolation Forest,Regressão Linear,54.91784528380941,2.415779362319273,20
+Diabetes (regressão),0.1,Nenhum,KNN,60.56965660124895,3.6373551040232357,20
+Diabetes (regressão),0.1,Nenhum,Random Forest,58.28877401652547,2.8511113440852704,20
+Diabetes (regressão),0.1,Nenhum,Regressão Linear,58.64705466884948,2.993560988106187,20
+Diabetes (regressão),0.1,RobustScaler,KNN,60.44829857429939,3.6088967253693065,20
+Diabetes (regressão),0.1,RobustScaler,Random Forest,58.32644537359165,2.832973914751513,20
+Diabetes (regressão),0.1,RobustScaler,Regressão Linear,58.64705466884948,2.9935609881061853,20
+Diabetes (regressão),0.1,Winsorização,KNN,60.37362303372934,3.477084638777128,20
+Diabetes (regressão),0.1,Winsorização,Random Forest,58.328845994648816,2.8920143671061886,20
+Diabetes (regressão),0.1,Winsorização,Regressão Linear,54.906160547088255,2.4271632798944025,20
+Diabetes (regressão),0.1,Z-score (remoção),KNN,60.618783335742684,3.3134939147000204,20
+Diabetes (regressão),0.1,Z-score (remoção),Random Forest,58.25283077555564,3.262367546035458,20
+Diabetes (regressão),0.1,Z-score (remoção),Regressão Linear,54.78075353162113,2.3914116738434115,20
+Diabetes (regressão),0.2,IQR (remoção),KNN,60.5603280167425,3.3664364185169555,20
+Diabetes (regressão),0.2,IQR (remoção),Random Forest,57.84194160645685,2.977610567728053,20
+Diabetes (regressão),0.2,IQR (remoção),Regressão Linear,55.304710059434115,2.1046689213565974,20
+Diabetes (regressão),0.2,Isolation Forest,KNN,60.67087178686428,3.5509398486236106,20
+Diabetes (regressão),0.2,Isolation Forest,Random Forest,57.96049919177356,2.9364082299705427,20
+Diabetes (regressão),0.2,Isolation Forest,Regressão Linear,57.95242997290417,2.916627370224077,20
+Diabetes (regressão),0.2,Nenhum,KNN,60.33797657448868,3.3428748450619445,20
+Diabetes (regressão),0.2,Nenhum,Random Forest,57.958466445799345,2.8513263243099076,20
+Diabetes (regressão),0.2,Nenhum,Regressão Linear,62.33403371044585,3.792753084290627,20
+Diabetes (regressão),0.2,RobustScaler,KNN,60.020524418690584,2.9926307739280937,20
+Diabetes (regressão),0.2,RobustScaler,Random Forest,57.99339166761003,2.90790899053417,20
+Diabetes (regressão),0.2,RobustScaler,Regressão Linear,62.33403371044585,3.792753084290629,20
+Diabetes (regressão),0.2,Winsorização,KNN,60.032261777414945,3.364757880198069,20
+Diabetes (regressão),0.2,Winsorização,Random Forest,58.09594096302919,2.8348331727727083,20
+Diabetes (regressão),0.2,Winsorização,Regressão Linear,55.95774764123547,2.8911505196671707,20
+Diabetes (regressão),0.2,Z-score (remoção),KNN,60.62450206182224,3.6308430305491566,20
+Diabetes (regressão),0.2,Z-score (remoção),Random Forest,57.80794754906795,3.402599831030652,20
+Diabetes (regressão),0.2,Z-score (remoção),Regressão Linear,55.362926308891154,2.4114867106825124,20
