@@ -98,6 +98,108 @@ def grafico_ausentes(ausentes, dataset, caminho):
                     "▲/▼ na borda = valor fora da escala do gráfico", y=1.01)
     elementos_legenda, textos_legenda = eixos[0, 0].get_legend_handles_labels()
     figura.legend(elementos_legenda, textos_legenda, loc="lower center", ncol=len(estrategias), bbox_to_anchor=(0.5, -0.02))
+    figura.tight_layout(rect=[0, 0.04, 1, 0.96])
+    figura.savefig(caminho)
+    plt.close(figura)
+
+# Função para a construção de mapa de calor com a variação do desempenho das estratégias de imputação
+def grafico_mapa_calor(ausentes, caminho):
+    ordem = ["Média", "Mediana", "KNN", "Iterativa (MICE)"]
+    figura, eixos = plt.subplots(1, 2, figsize=(10, 3.0))
+
+    for eixo, dataset in zip(eixos, ausentes.dataset.unique()):
+        dados = ausentes[ausentes.dataset == dataset]
+        tarefa = dados.tarefa.iloc[0]
+        metrica = METRICA[tarefa]
+
+        referencia = dados[dados.taxa == 0].groupby("modelo")[metrica].mean().mean()
+        tabela = (dados[dados.taxa == 0.2].groupby(["estrategia", "mecanismo"])[metrica].mean().unstack())
+
+        variacao = (tabela - referencia) / referencia * 100
+        if tarefa == "reg":
+            variacao = -variacao
+        variacao = variacao.reindex(ordem)[["MCAR", "MAR", "MNAR"]]
+
+        limite = np.nanmax(np.abs(variacao.values))
+        imagem = eixo.imshow(variacao.values, cmap="RdBu", vmin=-limite, vmax=limite, aspect="auto")
+
+        eixo.set_xticks(range(3), variacao.columns)
+        eixo.set_yticks(range(len(variacao)), variacao.index)
+        eixo.grid(False)
+
+        for (linha, coluna), valor in np.ndenumerate(variacao.values):
+            cor = "white" if abs(valor) > 0.55 * limite else TEXTO
+            eixo.text(coluna, linha, f"{valor:+.1f}%", ha="center", va="center", fontsize=8, color=cor)
+
+        eixo.set_title(f"{dataset}\nvariação de {metrica} vs. treino limpo (20% ausentes)", fontsize=9)
+        figura.colorbar(imagem, ax=eixo, fraction=0.04, label="% (positivo = melhor)")
+
     figura.tight_layout()
+    figura.savefig(caminho)
+    plt.close(figura)
+
+# Função para a construção das figuras para comparar o desempenho dos modelos após o tratamento de outliers
+def grafico_outliers(outliers, dataset, caminho):
+    dados_dataset = outliers[outliers.dataset == dataset]
+    tarefa = dados_dataset.tarefa.iloc[0]
+    metrica = METRICA[tarefa]
+    dica = "maior é melhor" if tarefa == "clf" else "menor é melhor"
+
+    modelos = list(dados_dataset.modelo.unique())
+    estrategias = list(dados_dataset.estrategia.unique())
+
+    figura, eixos = plt.subplots(1, len(modelos), figsize=(10, 3.2))
+
+    for i, modelo in enumerate(modelos):
+        eixo = eixos[i]
+
+        for k, est in enumerate(estrategias):
+            media = (dados_dataset[(dados_dataset.modelo == modelo) & (dados_dataset.estrategia == est)]).groupby("taxa")[metrica].mean()
+            eixo.plot(media.index * 100, media.values, marker=MARCADORES[k], color=PALETA[k], lw=2, ms=5, label=est)
+
+        eixo.set_title(modelo, fontweight="bold")
+        eixo.set_xlabel("% de linhas com outliers no treino")
+
+        if i == 0:
+            eixo.set_ylabel(metrica)
+
+    figura.suptitle(f"{dataset}: {metrica} no teste por tratamento de outliers ({dica})", y=1.02)
+    elementos_legenda, textos_legenda = eixos[0].get_legend_handles_labels()
+    figura.legend(elementos_legenda, textos_legenda, loc="lower center", ncol=3, bbox_to_anchor=(0.5, -0.04))
+    figura.tight_layout()
+    figura.subplots_adjust(bottom=0.32)
+    figura.savefig(caminho)
+    plt.close(figura)
+
+# Função para a construção das figuras das linhas removidas por cada método
+def grafico_linhas_removidas(outliers, caminho):
+    metodos = ["Z-score (remoção)", "IQR (remoção)", "Isolation Forest"]
+    dados = outliers[outliers.estrategia.isin(metodos)]
+    dados = dados.drop_duplicates(["dataset", "repeticao", "taxa", "estrategia"])
+    dados = dados.assign(removidas=(1 - dados.linhas_treino / dados.linhas_treino_orig) * 100)
+
+    figura, eixos = plt.subplots(1, 2, figsize=(9, 3), sharey=True)
+
+    for eixo, dataset in zip(eixos, dados.dataset.unique()):
+        parte = dados[dados.dataset == dataset]
+        taxas = sorted(parte.taxa.unique())
+        largura = 0.8 / len(metodos)
+
+        for k, metodo in enumerate(metodos):
+            media = (parte[parte.estrategia == metodo].groupby("taxa").removidas.mean().reindex(taxas))
+            x = np.arange(len(taxas)) + (k - 1) * largura
+            eixo.bar(x, media.values, width=largura - 0.02, color=PALETA[k + 1], label=metodo)
+
+        eixo.plot(np.arange(len(taxas)), [taxa * 100 for taxa in taxas], "k--", lw=1.2, label="Outliers realmente injetados")
+        eixo.set_xticks(np.arange(len(taxas)), [f"{taxa * 100:.0f}%" for taxa in taxas])
+        eixo.set_xlabel("% de linhas com outliers injetados")
+        eixo.set_title(dataset.split(" (")[0], fontweight="bold")
+
+    eixos[0].set_ylabel("% de linhas removidas do treino")
+    elementos_legenda, textos_legenda = eixos[0].get_legend_handles_labels()
+    figura.legend(elementos_legenda, textos_legenda, loc="lower center", ncol=4, bbox_to_anchor=(0.5, -0.04))
+    figura.suptitle("Quantas linhas cada método de remoção descarta", y=1.02)
+    figura.tight_layout()
+    figura.subplots_adjust(bottom=0.28)
     figura.savefig(caminho)
     plt.close(figura)
