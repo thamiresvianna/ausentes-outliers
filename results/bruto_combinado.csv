@@ -1,0 +1,961 @@
+dataset,tarefa,repeticao,pipeline,modelo,F1,Acurácia,reserva,RMSE,R2
+Breast Cancer (classificação),clf,0,Limpo (referência),Regressão Logística,0.9671361502347418,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,0,Limpo (referência),KNN,0.958904109589041,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,0,Limpo (referência),Random Forest,0.9629629629629629,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,0,Média (sem tratar outliers),Regressão Logística,0.9493087557603687,0.935672514619883,False,,
+Breast Cancer (classificação),clf,0,Média (sem tratar outliers),KNN,0.9585253456221198,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,0,Média (sem tratar outliers),Random Forest,0.9444444444444444,0.9298245614035088,False,,
+Breast Cancer (classificação),clf,0,Mediana (sem tratar outliers),Regressão Logística,0.9295774647887324,0.9122807017543859,False,,
+Breast Cancer (classificação),clf,0,Mediana (sem tratar outliers),KNN,0.9541284403669725,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,0,Mediana (sem tratar outliers),Random Forest,0.9473684210526315,0.935672514619883,False,,
+Breast Cancer (classificação),clf,0,KNN -> Winsorização,Regressão Logística,0.957345971563981,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,0,KNN -> Winsorização,KNN,0.9541284403669725,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,0,KNN -> Winsorização,Random Forest,0.9383886255924171,0.9239766081871345,False,,
+Breast Cancer (classificação),clf,0,Winsorização -> KNN,Regressão Logística,0.9528301886792453,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,0,Winsorização -> KNN,KNN,0.944954128440367,0.9298245614035088,False,,
+Breast Cancer (classificação),clf,0,Winsorização -> KNN,Random Forest,0.9339622641509434,0.9181286549707602,False,,
+Breast Cancer (classificação),clf,0,MICE -> Winsorização,Regressão Logística,0.9626168224299065,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,0,MICE -> Winsorização,KNN,0.963302752293578,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,0,MICE -> Winsorização,Random Forest,0.944954128440367,0.9298245614035088,False,,
+Breast Cancer (classificação),clf,0,Winsorização -> MICE,Regressão Logística,0.958139534883721,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,0,Winsorização -> MICE,KNN,0.9537037037037037,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,0,Winsorização -> MICE,Random Forest,0.9493087557603687,0.935672514619883,False,,
+Breast Cancer (classificação),clf,0,Mediana + RobustScaler,Regressão Logística,0.9339622641509434,0.9181286549707602,False,,
+Breast Cancer (classificação),clf,0,Mediana + RobustScaler,KNN,0.9680365296803652,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,0,Mediana + RobustScaler,Random Forest,0.9473684210526315,0.935672514619883,False,,
+Breast Cancer (classificação),clf,1,Limpo (referência),Regressão Logística,0.967741935483871,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,1,Limpo (referência),KNN,0.9683257918552036,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,1,Limpo (referência),Random Forest,0.9629629629629629,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,1,Média (sem tratar outliers),Regressão Logística,0.9636363636363636,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,1,Média (sem tratar outliers),KNN,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,1,Média (sem tratar outliers),Random Forest,0.9577464788732394,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,1,Mediana (sem tratar outliers),Regressão Logística,0.967741935483871,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,1,Mediana (sem tratar outliers),KNN,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,1,Mediana (sem tratar outliers),Random Forest,0.9577464788732394,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,1,KNN -> Winsorização,Regressão Logística,0.9719626168224299,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,1,KNN -> Winsorização,KNN,0.9727272727272728,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,1,KNN -> Winsorização,Random Forest,0.9577464788732394,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,1,Winsorização -> KNN,Regressão Logística,0.967741935483871,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,1,Winsorização -> KNN,KNN,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,1,Winsorização -> KNN,Random Forest,0.9577464788732394,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,1,MICE -> Winsorização,Regressão Logística,0.958904109589041,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,1,MICE -> Winsorização,KNN,0.9680365296803652,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,1,MICE -> Winsorização,Random Forest,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,1,Winsorização -> MICE,Regressão Logística,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,1,Winsorização -> MICE,KNN,0.9771689497716894,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,1,Winsorização -> MICE,Random Forest,0.9626168224299065,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,1,Mediana + RobustScaler,Regressão Logística,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,1,Mediana + RobustScaler,KNN,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,1,Mediana + RobustScaler,Random Forest,0.9577464788732394,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,2,Limpo (referência),Regressão Logística,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,2,Limpo (referência),KNN,0.963963963963964,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,2,Limpo (referência),Random Forest,0.9727272727272728,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,2,Média (sem tratar outliers),Regressão Logística,0.9592760180995475,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,2,Média (sem tratar outliers),KNN,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,2,Média (sem tratar outliers),Random Forest,0.9683257918552036,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,2,Mediana (sem tratar outliers),Regressão Logística,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,2,Mediana (sem tratar outliers),KNN,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,2,Mediana (sem tratar outliers),Random Forest,0.9727272727272728,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,2,KNN -> Winsorização,Regressão Logística,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,2,KNN -> Winsorização,KNN,0.9636363636363636,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,2,KNN -> Winsorização,Random Forest,0.9727272727272728,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,2,Winsorização -> KNN,Regressão Logística,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,2,Winsorização -> KNN,KNN,0.9493087557603687,0.935672514619883,False,,
+Breast Cancer (classificação),clf,2,Winsorização -> KNN,Random Forest,0.9727272727272728,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,2,MICE -> Winsorização,Regressão Logística,0.9636363636363636,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,2,MICE -> Winsorização,KNN,0.9636363636363636,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,2,MICE -> Winsorização,Random Forest,0.9683257918552036,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,2,Winsorização -> MICE,Regressão Logística,0.9680365296803652,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,2,Winsorização -> MICE,KNN,0.9727272727272728,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,2,Winsorização -> MICE,Random Forest,0.9771689497716894,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,2,Mediana + RobustScaler,Regressão Logística,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,2,Mediana + RobustScaler,KNN,0.963302752293578,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,2,Mediana + RobustScaler,Random Forest,0.9727272727272728,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,3,Limpo (referência),Regressão Logística,0.9906542056074766,0.9883040935672515,False,,
+Breast Cancer (classificação),clf,3,Limpo (referência),KNN,0.967741935483871,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,3,Limpo (referência),Random Forest,0.9719626168224299,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,3,Média (sem tratar outliers),Regressão Logística,0.963302752293578,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,3,Média (sem tratar outliers),KNN,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,3,Média (sem tratar outliers),Random Forest,0.9671361502347418,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,3,Mediana (sem tratar outliers),Regressão Logística,0.9671361502347418,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,3,Mediana (sem tratar outliers),KNN,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,3,Mediana (sem tratar outliers),Random Forest,0.9671361502347418,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,3,KNN -> Winsorização,Regressão Logística,0.9765258215962441,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,3,KNN -> Winsorização,KNN,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,3,KNN -> Winsorização,Random Forest,0.9765258215962441,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,3,Winsorização -> KNN,Regressão Logística,0.9765258215962441,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,3,Winsorização -> KNN,KNN,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,3,Winsorização -> KNN,Random Forest,0.9765258215962441,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,3,MICE -> Winsorização,Regressão Logística,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,3,MICE -> Winsorização,KNN,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,3,MICE -> Winsorização,Random Forest,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,3,Winsorização -> MICE,Regressão Logística,0.986046511627907,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,3,Winsorização -> MICE,KNN,0.9771689497716894,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,3,Winsorização -> MICE,Random Forest,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,3,Mediana + RobustScaler,Regressão Logística,0.9622641509433962,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,3,Mediana + RobustScaler,KNN,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,3,Mediana + RobustScaler,Random Forest,0.9671361502347418,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,4,Limpo (referência),Regressão Logística,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,4,Limpo (referência),KNN,0.9680365296803652,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,4,Limpo (referência),Random Forest,0.963963963963964,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,4,Média (sem tratar outliers),Regressão Logística,0.958139534883721,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,4,Média (sem tratar outliers),KNN,0.9771689497716894,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,4,Média (sem tratar outliers),Random Forest,0.9636363636363636,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,4,Mediana (sem tratar outliers),Regressão Logística,0.958139534883721,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,4,Mediana (sem tratar outliers),KNN,0.967741935483871,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,4,Mediana (sem tratar outliers),Random Forest,0.9537037037037037,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,4,KNN -> Winsorização,Regressão Logística,0.967741935483871,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,4,KNN -> Winsorização,KNN,0.9629629629629629,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,4,KNN -> Winsorização,Random Forest,0.9585253456221198,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,4,Winsorização -> KNN,Regressão Logística,0.958139534883721,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,4,Winsorização -> KNN,KNN,0.9585253456221198,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,4,Winsorização -> KNN,Random Forest,0.958904109589041,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,4,MICE -> Winsorização,Regressão Logística,0.967741935483871,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,4,MICE -> Winsorização,KNN,0.9727272727272728,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,4,MICE -> Winsorização,Random Forest,0.963963963963964,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,4,Winsorização -> MICE,Regressão Logística,0.967741935483871,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,4,Winsorização -> MICE,KNN,0.9636363636363636,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,4,Winsorização -> MICE,Random Forest,0.958904109589041,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,4,Mediana + RobustScaler,Regressão Logística,0.958139534883721,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,4,Mediana + RobustScaler,KNN,0.963302752293578,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,4,Mediana + RobustScaler,Random Forest,0.9537037037037037,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,5,Limpo (referência),Regressão Logística,0.9809523809523809,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,5,Limpo (referência),KNN,0.9859154929577465,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,5,Limpo (referência),Random Forest,0.9811320754716981,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,5,Média (sem tratar outliers),Regressão Logística,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,5,Média (sem tratar outliers),KNN,0.9813084112149533,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,5,Média (sem tratar outliers),Random Forest,0.9671361502347418,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,5,Mediana (sem tratar outliers),Regressão Logística,0.9811320754716981,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,5,Mediana (sem tratar outliers),KNN,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,5,Mediana (sem tratar outliers),Random Forest,0.976303317535545,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,5,KNN -> Winsorização,Regressão Logística,0.9905660377358491,0.9883040935672515,False,,
+Breast Cancer (classificação),clf,5,KNN -> Winsorização,KNN,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,5,KNN -> Winsorização,Random Forest,0.976303317535545,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,5,Winsorização -> KNN,Regressão Logística,0.9905660377358491,0.9883040935672515,False,,
+Breast Cancer (classificação),clf,5,Winsorização -> KNN,KNN,0.9813084112149533,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,5,Winsorização -> KNN,Random Forest,0.9716981132075472,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,5,MICE -> Winsorização,Regressão Logística,0.9811320754716981,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,5,MICE -> Winsorização,KNN,0.9813084112149533,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,5,MICE -> Winsorização,Random Forest,0.9719626168224299,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,5,Winsorização -> MICE,Regressão Logística,0.9906542056074766,0.9883040935672515,False,,
+Breast Cancer (classificação),clf,5,Winsorização -> MICE,KNN,0.9861751152073732,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,5,Winsorização -> MICE,Random Forest,0.9719626168224299,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,5,Mediana + RobustScaler,Regressão Logística,0.9811320754716981,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,5,Mediana + RobustScaler,KNN,0.967741935483871,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,5,Mediana + RobustScaler,Random Forest,0.976303317535545,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,6,Limpo (referência),Regressão Logística,0.9861751152073732,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,6,Limpo (referência),KNN,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,6,Limpo (referência),Random Forest,0.9629629629629629,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,6,Média (sem tratar outliers),Regressão Logística,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,6,Média (sem tratar outliers),KNN,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,6,Média (sem tratar outliers),Random Forest,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,6,Mediana (sem tratar outliers),Regressão Logística,0.9719626168224299,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,6,Mediana (sem tratar outliers),KNN,0.9719626168224299,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,6,Mediana (sem tratar outliers),Random Forest,0.9765258215962441,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,6,KNN -> Winsorização,Regressão Logística,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,6,KNN -> Winsorização,KNN,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,6,KNN -> Winsorização,Random Forest,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,6,Winsorização -> KNN,Regressão Logística,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,6,Winsorização -> KNN,KNN,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,6,Winsorização -> KNN,Random Forest,0.9629629629629629,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,6,MICE -> Winsorização,Regressão Logística,0.986046511627907,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,6,MICE -> Winsorização,KNN,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,6,MICE -> Winsorização,Random Forest,0.9585253456221198,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,6,Winsorização -> MICE,Regressão Logística,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,6,Winsorização -> MICE,KNN,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,6,Winsorização -> MICE,Random Forest,0.9629629629629629,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,6,Mediana + RobustScaler,Regressão Logística,0.9765258215962441,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,6,Mediana + RobustScaler,KNN,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,6,Mediana + RobustScaler,Random Forest,0.9765258215962441,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,7,Limpo (referência),Regressão Logística,0.9811320754716981,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,7,Limpo (referência),KNN,0.9861751152073732,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,7,Limpo (referência),Random Forest,0.966824644549763,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,7,Média (sem tratar outliers),Regressão Logística,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,7,Média (sem tratar outliers),KNN,0.9771689497716894,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,7,Média (sem tratar outliers),Random Forest,0.9765258215962441,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,7,Mediana (sem tratar outliers),Regressão Logística,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,7,Mediana (sem tratar outliers),KNN,0.9861751152073732,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,7,Mediana (sem tratar outliers),Random Forest,0.976303317535545,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,7,KNN -> Winsorização,Regressão Logística,0.966824644549763,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,7,KNN -> Winsorização,KNN,0.981651376146789,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,7,KNN -> Winsorização,Random Forest,0.9622641509433962,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,7,Winsorização -> KNN,Regressão Logística,0.9716981132075472,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,7,Winsorização -> KNN,KNN,0.9771689497716894,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,7,Winsorização -> KNN,Random Forest,0.9619047619047619,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,7,MICE -> Winsorização,Regressão Logística,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,7,MICE -> Winsorização,KNN,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,7,MICE -> Winsorização,Random Forest,0.9716981132075472,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,7,Winsorização -> MICE,Regressão Logística,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,7,Winsorização -> MICE,KNN,0.9907407407407407,0.9883040935672515,False,,
+Breast Cancer (classificação),clf,7,Winsorização -> MICE,Random Forest,0.9813084112149533,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,7,Mediana + RobustScaler,Regressão Logística,0.9626168224299065,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,7,Mediana + RobustScaler,KNN,0.981651376146789,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,7,Mediana + RobustScaler,Random Forest,0.976303317535545,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,8,Limpo (referência),Regressão Logística,0.9716981132075472,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,8,Limpo (referência),KNN,0.954954954954955,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,8,Limpo (referência),Random Forest,0.958904109589041,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,8,Média (sem tratar outliers),Regressão Logística,0.944954128440367,0.9298245614035088,False,,
+Breast Cancer (classificação),clf,8,Média (sem tratar outliers),KNN,0.954954954954955,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,8,Média (sem tratar outliers),Random Forest,0.9629629629629629,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,8,Mediana (sem tratar outliers),Regressão Logística,0.9400921658986175,0.9239766081871345,False,,
+Breast Cancer (classificação),clf,8,Mediana (sem tratar outliers),KNN,0.954954954954955,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,8,Mediana (sem tratar outliers),Random Forest,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,8,KNN -> Winsorização,Regressão Logística,0.9577464788732394,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,8,KNN -> Winsorização,KNN,0.9459459459459459,0.9298245614035088,False,,
+Breast Cancer (classificação),clf,8,KNN -> Winsorização,Random Forest,0.9541284403669725,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,8,Winsorização -> KNN,Regressão Logística,0.9488372093023256,0.935672514619883,False,,
+Breast Cancer (classificação),clf,8,Winsorização -> KNN,KNN,0.954954954954955,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,8,Winsorização -> KNN,Random Forest,0.9541284403669725,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,8,MICE -> Winsorização,Regressão Logística,0.9541284403669725,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,8,MICE -> Winsorização,KNN,0.954954954954955,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,8,MICE -> Winsorização,Random Forest,0.9502262443438914,0.935672514619883,False,,
+Breast Cancer (classificação),clf,8,Winsorização -> MICE,Regressão Logística,0.9636363636363636,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,8,Winsorização -> MICE,KNN,0.9596412556053812,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,8,Winsorização -> MICE,Random Forest,0.958904109589041,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,8,Mediana + RobustScaler,Regressão Logística,0.9444444444444444,0.9298245614035088,False,,
+Breast Cancer (classificação),clf,8,Mediana + RobustScaler,KNN,0.954954954954955,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,8,Mediana + RobustScaler,Random Forest,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,9,Limpo (referência),Regressão Logística,0.9859154929577465,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,9,Limpo (referência),KNN,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,9,Limpo (referência),Random Forest,0.9629629629629629,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,9,Média (sem tratar outliers),Regressão Logística,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,9,Média (sem tratar outliers),KNN,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,9,Média (sem tratar outliers),Random Forest,0.9528301886792453,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,9,Mediana (sem tratar outliers),Regressão Logística,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,9,Mediana (sem tratar outliers),KNN,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,9,Mediana (sem tratar outliers),Random Forest,0.9468599033816425,0.935672514619883,False,,
+Breast Cancer (classificação),clf,9,KNN -> Winsorização,Regressão Logística,0.9861751152073732,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,9,KNN -> Winsorização,KNN,0.9626168224299065,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,9,KNN -> Winsorização,Random Forest,0.9523809523809523,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,9,Winsorização -> KNN,Regressão Logística,0.9861751152073732,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,9,Winsorização -> KNN,KNN,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,9,Winsorização -> KNN,Random Forest,0.957345971563981,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,9,MICE -> Winsorização,Regressão Logística,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,9,MICE -> Winsorização,KNN,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,9,MICE -> Winsorização,Random Forest,0.9626168224299065,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,9,Winsorização -> MICE,Regressão Logística,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,9,Winsorização -> MICE,KNN,0.9813084112149533,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,9,Winsorização -> MICE,Random Forest,0.958139534883721,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,9,Mediana + RobustScaler,Regressão Logística,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,9,Mediana + RobustScaler,KNN,0.9765258215962441,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,9,Mediana + RobustScaler,Random Forest,0.9468599033816425,0.935672514619883,False,,
+Breast Cancer (classificação),clf,10,Limpo (referência),Regressão Logística,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,10,Limpo (referência),KNN,0.967741935483871,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,10,Limpo (referência),Random Forest,0.9537037037037037,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,10,Média (sem tratar outliers),Regressão Logística,0.9629629629629629,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,10,Média (sem tratar outliers),KNN,0.9506726457399103,0.935672514619883,False,,
+Breast Cancer (classificação),clf,10,Média (sem tratar outliers),Random Forest,0.9488372093023256,0.935672514619883,False,,
+Breast Cancer (classificação),clf,10,Mediana (sem tratar outliers),Regressão Logística,0.9671361502347418,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,10,Mediana (sem tratar outliers),KNN,0.9506726457399103,0.935672514619883,False,,
+Breast Cancer (classificação),clf,10,Mediana (sem tratar outliers),Random Forest,0.9478672985781991,0.935672514619883,False,,
+Breast Cancer (classificação),clf,10,KNN -> Winsorização,Regressão Logística,0.9813084112149533,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,10,KNN -> Winsorização,KNN,0.954954954954955,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,10,KNN -> Winsorização,Random Forest,0.9439252336448598,0.9298245614035088,False,,
+Breast Cancer (classificação),clf,10,Winsorização -> KNN,Regressão Logística,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,10,Winsorização -> KNN,KNN,0.9636363636363636,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,10,Winsorização -> KNN,Random Forest,0.9528301886792453,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,10,MICE -> Winsorização,Regressão Logística,0.9813084112149533,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,10,MICE -> Winsorização,KNN,0.9727272727272728,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,10,MICE -> Winsorização,Random Forest,0.9532710280373832,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,10,Winsorização -> MICE,Regressão Logística,0.9765258215962441,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,10,Winsorização -> MICE,KNN,0.9680365296803652,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,10,Winsorização -> MICE,Random Forest,0.958139534883721,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,10,Mediana + RobustScaler,Regressão Logística,0.957345971563981,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,10,Mediana + RobustScaler,KNN,0.9592760180995475,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,10,Mediana + RobustScaler,Random Forest,0.9478672985781991,0.935672514619883,False,,
+Breast Cancer (classificação),clf,11,Limpo (referência),Regressão Logística,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,11,Limpo (referência),KNN,0.9636363636363636,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,11,Limpo (referência),Random Forest,0.963302752293578,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,11,Média (sem tratar outliers),Regressão Logística,0.958904109589041,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,11,Média (sem tratar outliers),KNN,0.963963963963964,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,11,Média (sem tratar outliers),Random Forest,0.9585253456221198,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,11,Mediana (sem tratar outliers),Regressão Logística,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,11,Mediana (sem tratar outliers),KNN,0.9683257918552036,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,11,Mediana (sem tratar outliers),Random Forest,0.9629629629629629,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,11,KNN -> Winsorização,Regressão Logística,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,11,KNN -> Winsorização,KNN,0.954954954954955,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,11,KNN -> Winsorização,Random Forest,0.9545454545454546,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,11,Winsorização -> KNN,Regressão Logística,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,11,Winsorização -> KNN,KNN,0.963963963963964,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,11,Winsorização -> KNN,Random Forest,0.963302752293578,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,11,MICE -> Winsorização,Regressão Logística,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,11,MICE -> Winsorização,KNN,0.963963963963964,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,11,MICE -> Winsorização,Random Forest,0.9636363636363636,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,11,Winsorização -> MICE,Regressão Logística,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,11,Winsorização -> MICE,KNN,0.9636363636363636,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,11,Winsorização -> MICE,Random Forest,0.963302752293578,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,11,Mediana + RobustScaler,Regressão Logística,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,11,Mediana + RobustScaler,KNN,0.9727272727272728,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,11,Mediana + RobustScaler,Random Forest,0.9629629629629629,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,12,Limpo (referência),Regressão Logística,0.986046511627907,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,12,Limpo (referência),KNN,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,12,Limpo (referência),Random Forest,0.9537037037037037,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,12,Média (sem tratar outliers),Regressão Logística,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,12,Média (sem tratar outliers),KNN,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,12,Média (sem tratar outliers),Random Forest,0.9483568075117371,0.935672514619883,False,,
+Breast Cancer (classificação),clf,12,Mediana (sem tratar outliers),Regressão Logística,0.9813084112149533,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,12,Mediana (sem tratar outliers),KNN,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,12,Mediana (sem tratar outliers),Random Forest,0.9333333333333333,0.9181286549707602,False,,
+Breast Cancer (classificação),clf,12,KNN -> Winsorização,Regressão Logística,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,12,KNN -> Winsorização,KNN,0.9537037037037037,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,12,KNN -> Winsorização,Random Forest,0.9483568075117371,0.935672514619883,False,,
+Breast Cancer (classificação),clf,12,Winsorização -> KNN,Regressão Logística,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,12,Winsorização -> KNN,KNN,0.9537037037037037,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,12,Winsorização -> KNN,Random Forest,0.9483568075117371,0.935672514619883,False,,
+Breast Cancer (classificação),clf,12,MICE -> Winsorização,Regressão Logística,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,12,MICE -> Winsorização,KNN,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,12,MICE -> Winsorização,Random Forest,0.9532710280373832,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,12,Winsorização -> MICE,Regressão Logística,0.9859154929577465,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,12,Winsorização -> MICE,KNN,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,12,Winsorização -> MICE,Random Forest,0.9483568075117371,0.935672514619883,False,,
+Breast Cancer (classificação),clf,12,Mediana + RobustScaler,Regressão Logística,0.986046511627907,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,12,Mediana + RobustScaler,KNN,0.9585253456221198,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,12,Mediana + RobustScaler,Random Forest,0.9333333333333333,0.9181286549707602,False,,
+Breast Cancer (classificação),clf,13,Limpo (referência),Regressão Logística,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,13,Limpo (referência),KNN,0.9813084112149533,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,13,Limpo (referência),Random Forest,0.9339622641509434,0.9181286549707602,False,,
+Breast Cancer (classificação),clf,13,Média (sem tratar outliers),Regressão Logística,0.9861751152073732,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,13,Média (sem tratar outliers),KNN,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,13,Média (sem tratar outliers),Random Forest,0.9433962264150944,0.9298245614035088,False,,
+Breast Cancer (classificação),clf,13,Mediana (sem tratar outliers),Regressão Logística,0.986046511627907,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,13,Mediana (sem tratar outliers),KNN,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,13,Mediana (sem tratar outliers),Random Forest,0.9478672985781991,0.935672514619883,False,,
+Breast Cancer (classificação),clf,13,KNN -> Winsorização,Regressão Logística,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,13,KNN -> Winsorização,KNN,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,13,KNN -> Winsorização,Random Forest,0.9478672985781991,0.935672514619883,False,,
+Breast Cancer (classificação),clf,13,Winsorização -> KNN,Regressão Logística,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,13,Winsorização -> KNN,KNN,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,13,Winsorização -> KNN,Random Forest,0.9478672985781991,0.935672514619883,False,,
+Breast Cancer (classificação),clf,13,MICE -> Winsorização,Regressão Logística,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,13,MICE -> Winsorização,KNN,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,13,MICE -> Winsorização,Random Forest,0.9302325581395349,0.9122807017543859,False,,
+Breast Cancer (classificação),clf,13,Winsorização -> MICE,Regressão Logística,0.981651376146789,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,13,Winsorização -> MICE,KNN,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,13,Winsorização -> MICE,Random Forest,0.9389671361502347,0.9239766081871345,False,,
+Breast Cancer (classificação),clf,13,Mediana + RobustScaler,Regressão Logística,0.9906542056074766,0.9883040935672515,False,,
+Breast Cancer (classificação),clf,13,Mediana + RobustScaler,KNN,0.963302752293578,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,13,Mediana + RobustScaler,Random Forest,0.9478672985781991,0.935672514619883,False,,
+Breast Cancer (classificação),clf,14,Limpo (referência),Regressão Logística,0.986046511627907,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,14,Limpo (referência),KNN,0.967741935483871,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,14,Limpo (referência),Random Forest,0.9626168224299065,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,14,Média (sem tratar outliers),Regressão Logística,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,14,Média (sem tratar outliers),KNN,0.9444444444444444,0.9298245614035088,False,,
+Breast Cancer (classificação),clf,14,Média (sem tratar outliers),Random Forest,0.9577464788732394,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,14,Mediana (sem tratar outliers),Regressão Logística,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,14,Mediana (sem tratar outliers),KNN,0.9444444444444444,0.9298245614035088,False,,
+Breast Cancer (classificação),clf,14,Mediana (sem tratar outliers),Random Forest,0.9577464788732394,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,14,KNN -> Winsorização,Regressão Logística,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,14,KNN -> Winsorização,KNN,0.9444444444444444,0.9298245614035088,False,,
+Breast Cancer (classificação),clf,14,KNN -> Winsorização,Random Forest,0.9622641509433962,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,14,Winsorização -> KNN,Regressão Logística,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,14,Winsorização -> KNN,KNN,0.9400921658986175,0.9239766081871345,False,,
+Breast Cancer (classificação),clf,14,Winsorização -> KNN,Random Forest,0.9577464788732394,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,14,MICE -> Winsorização,Regressão Logística,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,14,MICE -> Winsorização,KNN,0.958904109589041,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,14,MICE -> Winsorização,Random Forest,0.9629629629629629,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,14,Winsorização -> MICE,Regressão Logística,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,14,Winsorização -> MICE,KNN,0.9497716894977168,0.935672514619883,False,,
+Breast Cancer (classificação),clf,14,Winsorização -> MICE,Random Forest,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,14,Mediana + RobustScaler,Regressão Logística,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,14,Mediana + RobustScaler,KNN,0.9585253456221198,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,14,Mediana + RobustScaler,Random Forest,0.9577464788732394,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,15,Limpo (referência),Regressão Logística,0.9953488372093023,0.9941520467836257,False,,
+Breast Cancer (classificação),clf,15,Limpo (referência),KNN,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,15,Limpo (referência),Random Forest,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,15,Média (sem tratar outliers),Regressão Logística,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,15,Média (sem tratar outliers),KNN,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,15,Média (sem tratar outliers),Random Forest,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,15,Mediana (sem tratar outliers),Regressão Logística,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,15,Mediana (sem tratar outliers),KNN,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,15,Mediana (sem tratar outliers),Random Forest,0.9626168224299065,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,15,KNN -> Winsorização,Regressão Logística,0.9907407407407407,0.9883040935672515,False,,
+Breast Cancer (classificação),clf,15,KNN -> Winsorização,KNN,0.9719626168224299,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,15,KNN -> Winsorização,Random Forest,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,15,Winsorização -> KNN,Regressão Logística,0.9907407407407407,0.9883040935672515,False,,
+Breast Cancer (classificação),clf,15,Winsorização -> KNN,KNN,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,15,Winsorização -> KNN,Random Forest,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,15,MICE -> Winsorização,Regressão Logística,0.9953488372093023,0.9941520467836257,False,,
+Breast Cancer (classificação),clf,15,MICE -> Winsorização,KNN,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,15,MICE -> Winsorização,Random Forest,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,15,Winsorização -> MICE,Regressão Logística,0.9953488372093023,0.9941520467836257,False,,
+Breast Cancer (classificação),clf,15,Winsorização -> MICE,KNN,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,15,Winsorização -> MICE,Random Forest,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,15,Mediana + RobustScaler,Regressão Logística,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,15,Mediana + RobustScaler,KNN,0.967741935483871,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,15,Mediana + RobustScaler,Random Forest,0.9626168224299065,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,16,Limpo (referência),Regressão Logística,0.9953488372093023,0.9941520467836257,False,,
+Breast Cancer (classificação),clf,16,Limpo (referência),KNN,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,16,Limpo (referência),Random Forest,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,16,Média (sem tratar outliers),Regressão Logística,0.981651376146789,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,16,Média (sem tratar outliers),KNN,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,16,Média (sem tratar outliers),Random Forest,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,16,Mediana (sem tratar outliers),Regressão Logística,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,16,Mediana (sem tratar outliers),KNN,0.967741935483871,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,16,Mediana (sem tratar outliers),Random Forest,0.9622641509433962,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,16,KNN -> Winsorização,Regressão Logística,0.9861751152073732,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,16,KNN -> Winsorização,KNN,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,16,KNN -> Winsorização,Random Forest,0.9767441860465116,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,16,Winsorização -> KNN,Regressão Logística,0.9861751152073732,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,16,Winsorização -> KNN,KNN,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,16,Winsorização -> KNN,Random Forest,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,16,MICE -> Winsorização,Regressão Logística,0.9907407407407407,0.9883040935672515,False,,
+Breast Cancer (classificação),clf,16,MICE -> Winsorização,KNN,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,16,MICE -> Winsorização,Random Forest,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,16,Winsorização -> MICE,Regressão Logística,0.9861751152073732,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,16,Winsorização -> MICE,KNN,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,16,Winsorização -> MICE,Random Forest,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,16,Mediana + RobustScaler,Regressão Logística,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,16,Mediana + RobustScaler,KNN,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,16,Mediana + RobustScaler,Random Forest,0.9622641509433962,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,17,Limpo (referência),Regressão Logística,0.9861751152073732,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,17,Limpo (referência),KNN,0.9771689497716894,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,17,Limpo (referência),Random Forest,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,17,Média (sem tratar outliers),Regressão Logística,0.9724770642201835,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,17,Média (sem tratar outliers),KNN,0.963963963963964,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,17,Média (sem tratar outliers),Random Forest,0.958904109589041,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,17,Mediana (sem tratar outliers),Regressão Logística,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,17,Mediana (sem tratar outliers),KNN,0.963963963963964,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,17,Mediana (sem tratar outliers),Random Forest,0.963302752293578,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,17,KNN -> Winsorização,Regressão Logística,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,17,KNN -> Winsorização,KNN,0.963963963963964,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,17,KNN -> Winsorização,Random Forest,0.958904109589041,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,17,Winsorização -> KNN,Regressão Logística,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,17,Winsorização -> KNN,KNN,0.9683257918552036,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,17,Winsorização -> KNN,Random Forest,0.9636363636363636,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,17,MICE -> Winsorização,Regressão Logística,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,17,MICE -> Winsorização,KNN,0.9727272727272728,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,17,MICE -> Winsorização,Random Forest,0.9680365296803652,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,17,Winsorização -> MICE,Regressão Logística,0.9907407407407407,0.9883040935672515,False,,
+Breast Cancer (classificação),clf,17,Winsorização -> MICE,KNN,0.9727272727272728,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,17,Winsorização -> MICE,Random Forest,0.9636363636363636,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,17,Mediana + RobustScaler,Regressão Logística,0.9814814814814815,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,17,Mediana + RobustScaler,KNN,0.9683257918552036,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,17,Mediana + RobustScaler,Random Forest,0.963302752293578,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,18,Limpo (referência),Regressão Logística,0.9636363636363636,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,18,Limpo (referência),KNN,0.9636363636363636,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,18,Limpo (referência),Random Forest,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,18,Média (sem tratar outliers),Regressão Logística,0.963302752293578,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,18,Média (sem tratar outliers),KNN,0.954954954954955,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,18,Média (sem tratar outliers),Random Forest,0.9629629629629629,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,18,Mediana (sem tratar outliers),Regressão Logística,0.967741935483871,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,18,Mediana (sem tratar outliers),KNN,0.954954954954955,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,18,Mediana (sem tratar outliers),Random Forest,0.9626168224299065,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,18,KNN -> Winsorização,Regressão Logística,0.9680365296803652,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,18,KNN -> Winsorização,KNN,0.9459459459459459,0.9298245614035088,False,,
+Breast Cancer (classificação),clf,18,KNN -> Winsorização,Random Forest,0.9674418604651163,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,18,Winsorização -> KNN,Regressão Logística,0.9680365296803652,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,18,Winsorização -> KNN,KNN,0.9502262443438914,0.935672514619883,False,,
+Breast Cancer (classificação),clf,18,Winsorização -> KNN,Random Forest,0.9671361502347418,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,18,MICE -> Winsorização,Regressão Logística,0.958904109589041,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,18,MICE -> Winsorização,KNN,0.954954954954955,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,18,MICE -> Winsorização,Random Forest,0.9541284403669725,0.9415204678362573,False,,
+Breast Cancer (classificação),clf,18,Winsorização -> MICE,Regressão Logística,0.9680365296803652,0.9590643274853801,False,,
+Breast Cancer (classificação),clf,18,Winsorização -> MICE,KNN,0.963963963963964,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,18,Winsorização -> MICE,Random Forest,0.9585253456221198,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,18,Mediana + RobustScaler,Regressão Logística,0.9629629629629629,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,18,Mediana + RobustScaler,KNN,0.9592760180995475,0.9473684210526315,False,,
+Breast Cancer (classificação),clf,18,Mediana + RobustScaler,Random Forest,0.9626168224299065,0.9532163742690059,False,,
+Breast Cancer (classificação),clf,19,Limpo (referência),Regressão Logística,0.9769585253456221,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,19,Limpo (referência),KNN,0.9907407407407407,0.9883040935672515,False,,
+Breast Cancer (classificação),clf,19,Limpo (referência),Random Forest,0.986046511627907,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,19,Média (sem tratar outliers),Regressão Logística,0.9907407407407407,0.9883040935672515,False,,
+Breast Cancer (classificação),clf,19,Média (sem tratar outliers),KNN,0.9861751152073732,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,19,Média (sem tratar outliers),Random Forest,0.9813084112149533,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,19,Mediana (sem tratar outliers),Regressão Logística,0.9859154929577465,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,19,Mediana (sem tratar outliers),KNN,0.9907407407407407,0.9883040935672515,False,,
+Breast Cancer (classificação),clf,19,Mediana (sem tratar outliers),Random Forest,0.986046511627907,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,19,KNN -> Winsorização,Regressão Logística,0.9813084112149533,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,19,KNN -> Winsorização,KNN,0.9722222222222222,0.9649122807017544,False,,
+Breast Cancer (classificação),clf,19,KNN -> Winsorização,Random Forest,0.9813084112149533,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,19,Winsorização -> KNN,Regressão Logística,0.9813084112149533,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,19,Winsorização -> KNN,KNN,0.9771689497716894,0.9707602339181286,False,,
+Breast Cancer (classificação),clf,19,Winsorização -> KNN,Random Forest,0.9859154929577465,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,19,MICE -> Winsorização,Regressão Logística,0.9907407407407407,0.9883040935672515,False,,
+Breast Cancer (classificação),clf,19,MICE -> Winsorização,KNN,0.981651376146789,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,19,MICE -> Winsorização,Random Forest,0.986046511627907,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,19,Winsorização -> MICE,Regressão Logística,0.9861751152073732,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,19,Winsorização -> MICE,KNN,0.986046511627907,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,19,Winsorização -> MICE,Random Forest,0.986046511627907,0.9824561403508771,False,,
+Breast Cancer (classificação),clf,19,Mediana + RobustScaler,Regressão Logística,0.9906542056074766,0.9883040935672515,False,,
+Breast Cancer (classificação),clf,19,Mediana + RobustScaler,KNN,0.981651376146789,0.9766081871345029,False,,
+Breast Cancer (classificação),clf,19,Mediana + RobustScaler,Random Forest,0.986046511627907,0.9824561403508771,False,,
+Diabetes (regressão),reg,0,Limpo (referência),Regressão Linear,,,False,55.651766938926656,0.39289927216962894
+Diabetes (regressão),reg,0,Limpo (referência),KNN,,,False,62.12438408342059,0.24346847453335752
+Diabetes (regressão),reg,0,Limpo (referência),Random Forest,,,False,59.25160182473544,0.3118184430407698
+Diabetes (regressão),reg,0,Média (sem tratar outliers),Regressão Linear,,,False,56.46644600974613,0.3749946333587235
+Diabetes (regressão),reg,0,Média (sem tratar outliers),KNN,,,False,63.66607198347101,0.2054541748883275
+Diabetes (regressão),reg,0,Média (sem tratar outliers),Random Forest,,,False,57.52036697154629,0.3514460117267807
+Diabetes (regressão),reg,0,Mediana (sem tratar outliers),Regressão Linear,,,False,56.480735054601844,0.37467827345554494
+Diabetes (regressão),reg,0,Mediana (sem tratar outliers),KNN,,,False,62.86715675530618,0.22526981597863371
+Diabetes (regressão),reg,0,Mediana (sem tratar outliers),Random Forest,,,False,57.52509815109604,0.35133931729069734
+Diabetes (regressão),reg,0,KNN -> Winsorização,Regressão Linear,,,False,54.90847517062361,0.4090079962364953
+Diabetes (regressão),reg,0,KNN -> Winsorização,KNN,,,False,60.17798663288736,0.2901311075246862
+Diabetes (regressão),reg,0,KNN -> Winsorização,Random Forest,,,False,57.19233614334909,0.3588221493689482
+Diabetes (regressão),reg,0,Winsorização -> KNN,Regressão Linear,,,False,55.093721176843445,0.40501358248377306
+Diabetes (regressão),reg,0,Winsorização -> KNN,KNN,,,False,58.84264731346765,0.32128531690537054
+Diabetes (regressão),reg,0,Winsorização -> KNN,Random Forest,,,False,58.194870520409424,0.336146497979694
+Diabetes (regressão),reg,0,MICE -> Winsorização,Regressão Linear,,,False,56.18720641722287,0.3811609398984057
+Diabetes (regressão),reg,0,MICE -> Winsorização,KNN,,,False,63.08562030068187,0.21987608150426663
+Diabetes (regressão),reg,0,MICE -> Winsorização,Random Forest,,,False,58.74347793585259,0.3235711078362986
+Diabetes (regressão),reg,0,Winsorização -> MICE,Regressão Linear,,,False,55.01606793140296,0.40668963792508284
+Diabetes (regressão),reg,0,Winsorização -> MICE,KNN,,,False,62.23058987177828,0.24087958102790508
+Diabetes (regressão),reg,0,Winsorização -> MICE,Random Forest,,,False,59.24128161483698,0.31205815165227424
+Diabetes (regressão),reg,0,Mediana + RobustScaler,Regressão Linear,,,False,56.480735054601844,0.37467827345554494
+Diabetes (regressão),reg,0,Mediana + RobustScaler,KNN,,,False,64.05556563423512,0.19570275855299302
+Diabetes (regressão),reg,0,Mediana + RobustScaler,Random Forest,,,False,57.461930319910294,0.35276311291890683
+Diabetes (regressão),reg,1,Limpo (referência),Regressão Linear,,,False,53.17033023617667,0.43845439143447806
+Diabetes (regressão),reg,1,Limpo (referência),KNN,,,False,60.59537191687465,0.27066806427921786
+Diabetes (regressão),reg,1,Limpo (referência),Random Forest,,,False,61.39474376855086,0.25129850164489886
+Diabetes (regressão),reg,1,Média (sem tratar outliers),Regressão Linear,,,False,55.978595446924935,0.37757028937964865
+Diabetes (regressão),reg,1,Média (sem tratar outliers),KNN,,,False,61.82993167655791,0.24064675513451717
+Diabetes (regressão),reg,1,Média (sem tratar outliers),Random Forest,,,False,60.716599686112275,0.2677469261428512
+Diabetes (regressão),reg,1,Mediana (sem tratar outliers),Regressão Linear,,,False,55.77347031939961,0.3821235314917799
+Diabetes (regressão),reg,1,Mediana (sem tratar outliers),KNN,,,False,63.26033571826797,0.20510584300951862
+Diabetes (regressão),reg,1,Mediana (sem tratar outliers),Random Forest,,,False,60.154529626508314,0.28124150549947247
+Diabetes (regressão),reg,1,KNN -> Winsorização,Regressão Linear,,,False,54.11522989375305,0.41831838763477314
+Diabetes (regressão),reg,1,KNN -> Winsorização,KNN,,,False,58.94643165206252,0.3098216054209544
+Diabetes (regressão),reg,1,KNN -> Winsorização,Random Forest,,,False,61.049039427640416,0.2597064085134889
+Diabetes (regressão),reg,1,Winsorização -> KNN,Regressão Linear,,,False,53.88758726769991,0.42320193034931586
+Diabetes (regressão),reg,1,Winsorização -> KNN,KNN,,,False,59.74659772614357,0.29095682874723194
+Diabetes (regressão),reg,1,Winsorização -> KNN,Random Forest,,,False,60.20167160394946,0.28011450894733003
+Diabetes (regressão),reg,1,MICE -> Winsorização,Regressão Linear,,,False,55.083712735698626,0.3973117432225104
+Diabetes (regressão),reg,1,MICE -> Winsorização,KNN,,,False,59.992475718686116,0.28510890270122
+Diabetes (regressão),reg,1,MICE -> Winsorização,Random Forest,,,False,58.92505644837016,0.3103220607847822
+Diabetes (regressão),reg,1,Winsorização -> MICE,Regressão Linear,,,False,54.07337790410698,0.41921776915819886
+Diabetes (regressão),reg,1,Winsorização -> MICE,KNN,,,False,59.255059743984376,0.30257549863385136
+Diabetes (regressão),reg,1,Winsorização -> MICE,Random Forest,,,False,62.103971153886015,0.23390070480708036
+Diabetes (regressão),reg,1,Mediana + RobustScaler,Regressão Linear,,,False,55.7734703193996,0.38212353149178
+Diabetes (regressão),reg,1,Mediana + RobustScaler,KNN,,,False,61.05588959416887,0.2595402660503445
+Diabetes (regressão),reg,1,Mediana + RobustScaler,Random Forest,,,False,60.240940915676404,0.27917504573929175
+Diabetes (regressão),reg,2,Limpo (referência),Regressão Linear,,,False,54.03495068132985,0.501257761751301
+Diabetes (regressão),reg,2,Limpo (referência),KNN,,,False,62.8760063971236,0.3247003415435832
+Diabetes (regressão),reg,2,Limpo (referência),Random Forest,,,False,59.987890093707556,0.385313315581964
+Diabetes (regressão),reg,2,Média (sem tratar outliers),Regressão Linear,,,False,59.74167534867056,0.39034880972665587
+Diabetes (regressão),reg,2,Média (sem tratar outliers),KNN,,,False,62.38146293005025,0.3352815369181199
+Diabetes (regressão),reg,2,Média (sem tratar outliers),Random Forest,,,False,59.83087716560752,0.3885268791188333
+Diabetes (regressão),reg,2,Mediana (sem tratar outliers),Regressão Linear,,,False,59.71010378292592,0.390993001796623
+Diabetes (regressão),reg,2,Mediana (sem tratar outliers),KNN,,,False,62.63230327501803,0.32992502766368803
+Diabetes (regressão),reg,2,Mediana (sem tratar outliers),Random Forest,,,False,59.54299595181026,0.39439702969002477
+Diabetes (regressão),reg,2,KNN -> Winsorização,Regressão Linear,,,False,55.8368469982866,0.4674401713960086
+Diabetes (regressão),reg,2,KNN -> Winsorização,KNN,,,False,63.07265413194628,0.3204696717235924
+Diabetes (regressão),reg,2,KNN -> Winsorização,Random Forest,,,False,56.97077760353882,0.445590165286854
+Diabetes (regressão),reg,2,Winsorização -> KNN,Regressão Linear,,,False,55.56885083227982,0.47254008261102043
+Diabetes (regressão),reg,2,Winsorização -> KNN,KNN,,,False,64.4457713400113,0.2905603074191603
+Diabetes (regressão),reg,2,Winsorização -> KNN,Random Forest,,,False,58.41799725905878,0.41706523145325836
+Diabetes (regressão),reg,2,MICE -> Winsorização,Regressão Linear,,,False,56.85304332321966,0.44787925453138167
+Diabetes (regressão),reg,2,MICE -> Winsorização,KNN,,,False,62.91632825350074,0.3238339357912743
+Diabetes (regressão),reg,2,MICE -> Winsorização,Random Forest,,,False,60.338858138878955,0.37809964363549786
+Diabetes (regressão),reg,2,Winsorização -> MICE,Regressão Linear,,,False,56.09743857632836,0.4624576389136402
+Diabetes (regressão),reg,2,Winsorização -> MICE,KNN,,,False,64.31972767682596,0.29333265170752965
+Diabetes (regressão),reg,2,Winsorização -> MICE,Random Forest,,,False,59.73231451226782,0.39053984547926723
+Diabetes (regressão),reg,2,Mediana + RobustScaler,Regressão Linear,,,False,59.71010378292591,0.390993001796623
+Diabetes (regressão),reg,2,Mediana + RobustScaler,KNN,,,False,62.86233197992966,0.3249940410209594
+Diabetes (regressão),reg,2,Mediana + RobustScaler,Random Forest,,,False,59.53594811578222,0.3945403861927128
+Diabetes (regressão),reg,3,Limpo (referência),Regressão Linear,,,False,55.68117657101346,0.43862187337165903
+Diabetes (regressão),reg,3,Limpo (referência),KNN,,,False,62.37508660171486,0.29553243366021364
+Diabetes (regressão),reg,3,Limpo (referência),Random Forest,,,False,58.14840673668572,0.38777040568407684
+Diabetes (regressão),reg,3,Média (sem tratar outliers),Regressão Linear,,,False,60.49306457540775,0.33740240899890306
+Diabetes (regressão),reg,3,Média (sem tratar outliers),KNN,,,False,60.780774562282254,0.33108468363119414
+Diabetes (regressão),reg,3,Média (sem tratar outliers),Random Forest,,,False,57.97034216456456,0.3915142566160654
+Diabetes (regressão),reg,3,Mediana (sem tratar outliers),Regressão Linear,,,False,60.439737891918696,0.3385700984901625
+Diabetes (regressão),reg,3,Mediana (sem tratar outliers),KNN,,,False,59.74302362770444,0.3537313677524939
+Diabetes (regressão),reg,3,Mediana (sem tratar outliers),Random Forest,,,False,58.36856671575145,0.3831256139000787
+Diabetes (regressão),reg,3,KNN -> Winsorização,Regressão Linear,,,False,57.69398720775838,0.39730194823078013
+Diabetes (regressão),reg,3,KNN -> Winsorização,KNN,,,False,62.37686818212763,0.2954921905564417
+Diabetes (regressão),reg,3,KNN -> Winsorização,Random Forest,,,False,56.19345670040107,0.4282447300479071
+Diabetes (regressão),reg,3,Winsorização -> KNN,Regressão Linear,,,False,57.79595915962454,0.39516957318389734
+Diabetes (regressão),reg,3,Winsorização -> KNN,KNN,,,False,62.658424776630966,0.28911782450498646
+Diabetes (regressão),reg,3,Winsorização -> KNN,Random Forest,,,False,56.275972690444355,0.4265643354126989
+Diabetes (regressão),reg,3,MICE -> Winsorização,Regressão Linear,,,False,57.607438915429405,0.3991088388453009
+Diabetes (regressão),reg,3,MICE -> Winsorização,KNN,,,False,65.16680967108,0.23106151110117534
+Diabetes (regressão),reg,3,MICE -> Winsorização,Random Forest,,,False,57.86036444479252,0.39382082904491056
+Diabetes (regressão),reg,3,Winsorização -> MICE,Regressão Linear,,,False,58.092410514282975,0.38894897753520974
+Diabetes (regressão),reg,3,Winsorização -> MICE,KNN,,,False,62.572645300080005,0.29106288970190985
+Diabetes (regressão),reg,3,Winsorização -> MICE,Random Forest,,,False,57.09383405603486,0.4097756852519816
+Diabetes (regressão),reg,3,Mediana + RobustScaler,Regressão Linear,,,False,60.43973789191871,0.3385700984901622
+Diabetes (regressão),reg,3,Mediana + RobustScaler,KNN,,,False,60.05787935134283,0.34690153036146
+Diabetes (regressão),reg,3,Mediana + RobustScaler,Random Forest,,,False,58.16461403908556,0.38742907309879926
+Diabetes (regressão),reg,4,Limpo (referência),Regressão Linear,,,False,54.43638100755466,0.4464049073155635
+Diabetes (regressão),reg,4,Limpo (referência),KNN,,,False,59.212188848839865,0.34500803459218443
+Diabetes (regressão),reg,4,Limpo (referência),Random Forest,,,False,56.3929627935222,0.4058945093457673
+Diabetes (regressão),reg,4,Média (sem tratar outliers),Regressão Linear,,,False,61.08939404132727,0.3028192678802838
+Diabetes (regressão),reg,4,Média (sem tratar outliers),KNN,,,False,59.08397235692337,0.34784156764707974
+Diabetes (regressão),reg,4,Média (sem tratar outliers),Random Forest,,,False,57.114437273887084,0.3905956556436122
+Diabetes (regressão),reg,4,Mediana (sem tratar outliers),Regressão Linear,,,False,61.02444880447719,0.3043008507394328
+Diabetes (regressão),reg,4,Mediana (sem tratar outliers),KNN,,,False,60.81552285024665,0.30905634788334113
+Diabetes (regressão),reg,4,Mediana (sem tratar outliers),Random Forest,,,False,58.357266757950946,0.3637854056312081
+Diabetes (regressão),reg,4,KNN -> Winsorização,Regressão Linear,,,False,54.51351769422369,0.4448349004465797
+Diabetes (regressão),reg,4,KNN -> Winsorização,KNN,,,False,58.43034282293759,0.3621910482960343
+Diabetes (regressão),reg,4,KNN -> Winsorização,Random Forest,,,False,56.60828232528831,0.4013490225862687
+Diabetes (regressão),reg,4,Winsorização -> KNN,Regressão Linear,,,False,54.846033530614335,0.43804156915102654
+Diabetes (regressão),reg,4,Winsorização -> KNN,KNN,,,False,59.18613178345685,0.34558438258705104
+Diabetes (regressão),reg,4,Winsorização -> KNN,Random Forest,,,False,55.855891020143396,0.4171568324988244
+Diabetes (regressão),reg,4,MICE -> Winsorização,Regressão Linear,,,False,54.938932035501786,0.4361362605148893
+Diabetes (regressão),reg,4,MICE -> Winsorização,KNN,,,False,61.04520450028162,0.30382752649571454
+Diabetes (regressão),reg,4,MICE -> Winsorização,Random Forest,,,False,56.12714281121368,0.4114821889692317
+Diabetes (regressão),reg,4,Winsorização -> MICE,Regressão Linear,,,False,54.69794337482355,0.44107216786827164
+Diabetes (regressão),reg,4,Winsorização -> MICE,KNN,,,False,59.71833385566145,0.33376245028056817
+Diabetes (regressão),reg,4,Winsorização -> MICE,Random Forest,,,False,55.763586954886506,0.4190815835132792
+Diabetes (regressão),reg,4,Mediana + RobustScaler,Regressão Linear,,,False,61.024448804477196,0.3043008507394327
+Diabetes (regressão),reg,4,Mediana + RobustScaler,KNN,,,False,58.504644118724855,0.36056791345262384
+Diabetes (regressão),reg,4,Mediana + RobustScaler,Random Forest,,,False,58.13049556201731,0.3687203462885258
+Diabetes (regressão),reg,5,Limpo (referência),Regressão Linear,,,False,55.87448478751477,0.5209056549810509
+Diabetes (regressão),reg,5,Limpo (referência),KNN,,,False,58.95927484480761,0.4665444371169888
+Diabetes (regressão),reg,5,Limpo (referência),Random Forest,,,False,57.65291065955644,0.48992215868505706
+Diabetes (regressão),reg,5,Média (sem tratar outliers),Regressão Linear,,,False,65.64653906391749,0.33867087282202557
+Diabetes (regressão),reg,5,Média (sem tratar outliers),KNN,,,False,59.87716750122641,0.44980520550413305
+Diabetes (regressão),reg,5,Média (sem tratar outliers),Random Forest,,,False,58.287390045754016,0.4786334069845004
+Diabetes (regressão),reg,5,Mediana (sem tratar outliers),Regressão Linear,,,False,65.72554776448341,0.33707803338670705
+Diabetes (regressão),reg,5,Mediana (sem tratar outliers),KNN,,,False,61.296393201793464,0.4234143591311751
+Diabetes (regressão),reg,5,Mediana (sem tratar outliers),Random Forest,,,False,58.57007466159371,0.4735640530335944
+Diabetes (regressão),reg,5,KNN -> Winsorização,Regressão Linear,,,False,58.588189085771305,0.47323837276938563
+Diabetes (regressão),reg,5,KNN -> Winsorização,KNN,,,False,58.941561475523635,0.4668649253170938
+Diabetes (regressão),reg,5,KNN -> Winsorização,Random Forest,,,False,57.878715197664256,0.4859187720720133
+Diabetes (regressão),reg,5,Winsorização -> KNN,Regressão Linear,,,False,58.68623979600019,0.47147376554868414
+Diabetes (regressão),reg,5,Winsorização -> KNN,KNN,,,False,57.29705735860165,0.4961994724231875
+Diabetes (regressão),reg,5,Winsorização -> KNN,Random Forest,,,False,59.14845439352458,0.4631156029093346
+Diabetes (regressão),reg,5,MICE -> Winsorização,Regressão Linear,,,False,59.008003208816675,0.46566229740999543
+Diabetes (regressão),reg,5,MICE -> Winsorização,KNN,,,False,58.388751620406076,0.476818520822197
+Diabetes (regressão),reg,5,MICE -> Winsorização,Random Forest,,,False,58.111113220271804,0.48178214551281395
+Diabetes (regressão),reg,5,Winsorização -> MICE,Regressão Linear,,,False,60.09685445301049,0.4457605134422623
+Diabetes (regressão),reg,5,Winsorização -> MICE,KNN,,,False,57.68977444216583,0.48926965354799157
+Diabetes (regressão),reg,5,Winsorização -> MICE,Random Forest,,,False,57.47034220432924,0.49314755269244204
+Diabetes (regressão),reg,5,Mediana + RobustScaler,Regressão Linear,,,False,65.72554776448341,0.33707803338670705
+Diabetes (regressão),reg,5,Mediana + RobustScaler,KNN,,,False,61.70200518304914,0.4157583187944798
+Diabetes (regressão),reg,5,Mediana + RobustScaler,Random Forest,,,False,58.842155851592985,0.468661685827092
+Diabetes (regressão),reg,6,Limpo (referência),Regressão Linear,,,False,55.55870624821778,0.46929893955633795
+Diabetes (regressão),reg,6,Limpo (referência),KNN,,,False,61.990249051311366,0.3393180079766883
+Diabetes (regressão),reg,6,Limpo (referência),Random Forest,,,False,59.45133915917747,0.3923283288701219
+Diabetes (regressão),reg,6,Média (sem tratar outliers),Regressão Linear,,,False,59.75354335544002,0.38613477040267985
+Diabetes (regressão),reg,6,Média (sem tratar outliers),KNN,,,False,61.06066994010003,0.35898404827557895
+Diabetes (regressão),reg,6,Média (sem tratar outliers),Random Forest,,,False,57.8798683624465,0.4240287887243225
+Diabetes (regressão),reg,6,Mediana (sem tratar outliers),Regressão Linear,,,False,59.69440358150704,0.3873492886853269
+Diabetes (regressão),reg,6,Mediana (sem tratar outliers),KNN,,,False,58.21221999194823,0.41739523664111333
+Diabetes (regressão),reg,6,Mediana (sem tratar outliers),Random Forest,,,False,58.71888453899442,0.40720941011139045
+Diabetes (regressão),reg,6,KNN -> Winsorização,Regressão Linear,,,False,54.82784063857098,0.48316967160170854
+Diabetes (regressão),reg,6,KNN -> Winsorização,KNN,,,False,60.249276662428606,0.37590689901919505
+Diabetes (regressão),reg,6,KNN -> Winsorização,Random Forest,,,False,58.33966316104646,0.41484146791313503
+Diabetes (regressão),reg,6,Winsorização -> KNN,Regressão Linear,,,False,55.196238262285505,0.47620099566863294
+Diabetes (regressão),reg,6,Winsorização -> KNN,KNN,,,False,60.81165796424977,0.364201651481199
+Diabetes (regressão),reg,6,Winsorização -> KNN,Random Forest,,,False,58.76945135042589,0.4061879861796184
+Diabetes (regressão),reg,6,MICE -> Winsorização,Regressão Linear,,,False,55.69367593703833,0.46671732576257496
+Diabetes (regressão),reg,6,MICE -> Winsorização,KNN,,,False,57.82498094295087,0.42512065658183895
+Diabetes (regressão),reg,6,MICE -> Winsorização,Random Forest,,,False,58.46282820694606,0.4123681195678266
+Diabetes (regressão),reg,6,Winsorização -> MICE,Regressão Linear,,,False,57.75661324874324,0.4264792369057825
+Diabetes (regressão),reg,6,Winsorização -> MICE,KNN,,,False,59.65949495550448,0.388065621871972
+Diabetes (regressão),reg,6,Winsorização -> MICE,Random Forest,,,False,58.95615555176244,0.4024090397443173
+Diabetes (regressão),reg,6,Mediana + RobustScaler,Regressão Linear,,,False,59.69440358150706,0.3873492886853265
+Diabetes (regressão),reg,6,Mediana + RobustScaler,KNN,,,False,59.63544386867205,0.38855891200914516
+Diabetes (regressão),reg,6,Mediana + RobustScaler,Random Forest,,,False,58.74053088943725,0.4067722724470252
+Diabetes (regressão),reg,7,Limpo (referência),Regressão Linear,,,False,52.782069721072446,0.5116106826161886
+Diabetes (regressão),reg,7,Limpo (referência),KNN,,,False,58.83504914180659,0.3931720651215429
+Diabetes (regressão),reg,7,Limpo (referência),Random Forest,,,False,54.742808831818195,0.47465152225028595
+Diabetes (regressão),reg,7,Média (sem tratar outliers),Regressão Linear,,,False,53.70566097680763,0.4943692754316785
+Diabetes (regressão),reg,7,Média (sem tratar outliers),KNN,,,False,58.79607679613106,0.39397572469758146
+Diabetes (regressão),reg,7,Média (sem tratar outliers),Random Forest,,,False,55.79152098917643,0.45433044115355714
+Diabetes (regressão),reg,7,Mediana (sem tratar outliers),Regressão Linear,,,False,53.66639941571647,0.4951082885958874
+Diabetes (regressão),reg,7,Mediana (sem tratar outliers),KNN,,,False,57.65954524529947,0.4171782513355269
+Diabetes (regressão),reg,7,Mediana (sem tratar outliers),Random Forest,,,False,56.160982214596906,0.4470794729793952
+Diabetes (regressão),reg,7,KNN -> Winsorização,Regressão Linear,,,False,51.81001013182198,0.529433855182593
+Diabetes (regressão),reg,7,KNN -> Winsorização,KNN,,,False,57.803985605490034,0.41425459231367645
+Diabetes (regressão),reg,7,KNN -> Winsorização,Random Forest,,,False,56.115552707240596,0.44797364350914215
+Diabetes (regressão),reg,7,Winsorização -> KNN,Regressão Linear,,,False,51.69757247179999,0.5314740765355102
+Diabetes (regressão),reg,7,Winsorização -> KNN,KNN,,,False,58.53653572801857,0.3993142112403738
+Diabetes (regressão),reg,7,Winsorização -> KNN,Random Forest,,,False,54.58103167582116,0.47775197702049876
+Diabetes (regressão),reg,7,MICE -> Winsorização,Regressão Linear,,,False,53.08768497722389,0.5059386298685391
+Diabetes (regressão),reg,7,MICE -> Winsorização,KNN,,,False,58.66792234928688,0.39661467849666676
+Diabetes (regressão),reg,7,MICE -> Winsorização,Random Forest,,,False,54.863366929373434,0.47233506262454505
+Diabetes (regressão),reg,7,Winsorização -> MICE,Regressão Linear,,,False,52.32542570209373,0.5200247267407595
+Diabetes (regressão),reg,7,Winsorização -> MICE,KNN,,,False,56.5400463574736,0.4395902991947841
+Diabetes (regressão),reg,7,Winsorização -> MICE,Random Forest,,,False,55.06113111259608,0.4685240932825444
+Diabetes (regressão),reg,7,Mediana + RobustScaler,Regressão Linear,,,False,53.666399415716484,0.4951082885958872
+Diabetes (regressão),reg,7,Mediana + RobustScaler,KNN,,,False,58.534673228137294,0.3993524355526894
+Diabetes (regressão),reg,7,Mediana + RobustScaler,Random Forest,,,False,56.07726072729206,0.4487267669854841
+Diabetes (regressão),reg,8,Limpo (referência),Regressão Linear,,,False,54.5786651605516,0.4541267565449074
+Diabetes (regressão),reg,8,Limpo (referência),KNN,,,False,59.13367550683256,0.3592099857031398
+Diabetes (regressão),reg,8,Limpo (referência),Random Forest,,,False,59.48119046217041,0.35165630523799907
+Diabetes (regressão),reg,8,Média (sem tratar outliers),Regressão Linear,,,False,55.2937925524621,0.439728223734694
+Diabetes (regressão),reg,8,Média (sem tratar outliers),KNN,,,False,56.815422030036245,0.40846770281799394
+Diabetes (regressão),reg,8,Média (sem tratar outliers),Random Forest,,,False,58.00820326354421,0.383369764945801
+Diabetes (regressão),reg,8,Mediana (sem tratar outliers),Regressão Linear,,,False,55.34029788783026,0.4387853843016418
+Diabetes (regressão),reg,8,Mediana (sem tratar outliers),KNN,,,False,58.883251381297576,0.3646258335561856
+Diabetes (regressão),reg,8,Mediana (sem tratar outliers),Random Forest,,,False,58.69642517710451,0.368651298409266
+Diabetes (regressão),reg,8,KNN -> Winsorização,Regressão Linear,,,False,53.44092749759826,0.4766479114565453
+Diabetes (regressão),reg,8,KNN -> Winsorização,KNN,,,False,60.72609774527277,0.3242333790115427
+Diabetes (regressão),reg,8,KNN -> Winsorização,Random Forest,,,False,57.710981194014884,0.3896725486835102
+Diabetes (regressão),reg,8,Winsorização -> KNN,Regressão Linear,,,False,52.995878585890765,0.4853284279186294
+Diabetes (regressão),reg,8,Winsorização -> KNN,KNN,,,False,59.48146865017671,0.35165024073726503
+Diabetes (regressão),reg,8,Winsorização -> KNN,Random Forest,,,False,58.70580213668218,0.368449561962209
+Diabetes (regressão),reg,8,MICE -> Winsorização,Regressão Linear,,,False,53.73347756317348,0.47090228656998856
+Diabetes (regressão),reg,8,MICE -> Winsorização,KNN,,,False,57.15544560587394,0.4013662227491158
+Diabetes (regressão),reg,8,MICE -> Winsorização,Random Forest,,,False,58.77534449325458,0.3669524179839806
+Diabetes (regressão),reg,8,Winsorização -> MICE,Regressão Linear,,,False,53.28529987251765,0.4796916254133966
+Diabetes (regressão),reg,8,Winsorização -> MICE,KNN,,,False,59.15251855270255,0.3588015429909759
+Diabetes (regressão),reg,8,Winsorização -> MICE,Random Forest,,,False,58.570700564887,0.37135303231511463
+Diabetes (regressão),reg,8,Mediana + RobustScaler,Regressão Linear,,,False,55.34029788783025,0.43878538430164193
+Diabetes (regressão),reg,8,Mediana + RobustScaler,KNN,,,False,59.77180163485698,0.3453055177700902
+Diabetes (regressão),reg,8,Mediana + RobustScaler,Random Forest,,,False,58.57561461109622,0.37124754169233876
+Diabetes (regressão),reg,9,Limpo (referência),Regressão Linear,,,False,47.5980464245601,0.5900357989532294
+Diabetes (regressão),reg,9,Limpo (referência),KNN,,,False,53.55503388230969,0.48099890378156485
+Diabetes (regressão),reg,9,Limpo (referência),Random Forest,,,False,52.6103451403759,0.4991473451494278
+Diabetes (regressão),reg,9,Média (sem tratar outliers),Regressão Linear,,,False,51.875350662712634,0.5130439463204337
+Diabetes (regressão),reg,9,Média (sem tratar outliers),KNN,,,False,53.26619207382026,0.4865821308620476
+Diabetes (regressão),reg,9,Média (sem tratar outliers),Random Forest,,,False,53.856724952009394,0.47513506581197906
+Diabetes (regressão),reg,9,Mediana (sem tratar outliers),Regressão Linear,,,False,51.943965285921045,0.5117549178067764
+Diabetes (regressão),reg,9,Mediana (sem tratar outliers),KNN,,,False,52.86006779145571,0.49438132074884933
+Diabetes (regressão),reg,9,Mediana (sem tratar outliers),Random Forest,,,False,53.516955650571745,0.4817366726466289
+Diabetes (regressão),reg,9,KNN -> Winsorização,Regressão Linear,,,False,47.35654744316363,0.5941853294640227
+Diabetes (regressão),reg,9,KNN -> Winsorização,KNN,,,False,56.92411516412042,0.4136455093917154
+Diabetes (regressão),reg,9,KNN -> Winsorização,Random Forest,,,False,54.48915458757983,0.46273590506048645
+Diabetes (regressão),reg,9,Winsorização -> KNN,Regressão Linear,,,False,47.646895809768175,0.5891938830689203
+Diabetes (regressão),reg,9,Winsorização -> KNN,KNN,,,False,58.37679784225741,0.38333653905958454
+Diabetes (regressão),reg,9,Winsorização -> KNN,Random Forest,,,False,55.548041180111554,0.44165172862374047
+Diabetes (regressão),reg,9,MICE -> Winsorização,Regressão Linear,,,False,49.709933988735415,0.5528491597407781
+Diabetes (regressão),reg,9,MICE -> Winsorização,KNN,,,False,54.75740620075596,0.4574329518596839
+Diabetes (regressão),reg,9,MICE -> Winsorização,Random Forest,,,False,54.29866615872384,0.4664857780235414
+Diabetes (regressão),reg,9,Winsorização -> MICE,Regressão Linear,,,False,49.75591976912495,0.5520214744179432
+Diabetes (regressão),reg,9,Winsorização -> MICE,KNN,,,False,54.29535767136684,0.466550791454161
+Diabetes (regressão),reg,9,Winsorização -> MICE,Random Forest,,,False,54.94742253835955,0.4536608417169423
+Diabetes (regressão),reg,9,Mediana + RobustScaler,Regressão Linear,,,False,51.943965285921045,0.5117549178067764
+Diabetes (regressão),reg,9,Mediana + RobustScaler,KNN,,,False,53.82720892868802,0.47571020960318444
+Diabetes (regressão),reg,9,Mediana + RobustScaler,Random Forest,,,False,53.71000628549554,0.4779908870622901
+Diabetes (regressão),reg,10,Limpo (referência),Regressão Linear,,,False,57.65605520274363,0.4746533674684248
+Diabetes (regressão),reg,10,Limpo (referência),KNN,,,False,60.60966944370501,0.4194495929221015
+Diabetes (regressão),reg,10,Limpo (referência),Random Forest,,,False,57.31354411566034,0.4808765674187194
+Diabetes (regressão),reg,10,Média (sem tratar outliers),Regressão Linear,,,False,61.670508451536364,0.3989492254649971
+Diabetes (regressão),reg,10,Média (sem tratar outliers),KNN,,,False,65.50048154560977,0.32197596583741583
+Diabetes (regressão),reg,10,Média (sem tratar outliers),Random Forest,,,False,59.6799514830781,0.4371236185427533
+Diabetes (regressão),reg,10,Mediana (sem tratar outliers),Regressão Linear,,,False,61.90281462516312,0.394412509599845
+Diabetes (regressão),reg,10,Mediana (sem tratar outliers),KNN,,,False,61.9812025833979,0.39287781934476385
+Diabetes (regressão),reg,10,Mediana (sem tratar outliers),Random Forest,,,False,59.168894566406486,0.44672249368968175
+Diabetes (regressão),reg,10,KNN -> Winsorização,Regressão Linear,,,False,57.887236200408154,0.47043200182238154
+Diabetes (regressão),reg,10,KNN -> Winsorização,KNN,,,False,61.13044108353602,0.4094302989290448
+Diabetes (regressão),reg,10,KNN -> Winsorização,Random Forest,,,False,59.768247435438155,0.435456845361466
+Diabetes (regressão),reg,10,Winsorização -> KNN,Regressão Linear,,,False,58.279541548085575,0.46322984996449235
+Diabetes (regressão),reg,10,Winsorização -> KNN,KNN,,,False,62.15402889813882,0.38948734056287637
+Diabetes (regressão),reg,10,Winsorização -> KNN,Random Forest,,,False,59.21575330813266,0.4458458116441416
+Diabetes (regressão),reg,10,MICE -> Winsorização,Regressão Linear,,,False,58.55312435090872,0.4581784799236177
+Diabetes (regressão),reg,10,MICE -> Winsorização,KNN,,,False,64.12490630809964,0.35015528663432605
+Diabetes (regressão),reg,10,MICE -> Winsorização,Random Forest,,,False,62.30140349497441,0.38658871184190235
+Diabetes (regressão),reg,10,Winsorização -> MICE,Regressão Linear,,,False,58.290547849943756,0.4630270888581892
+Diabetes (regressão),reg,10,Winsorização -> MICE,KNN,,,False,61.92984631550166,0.39388349883204854
+Diabetes (regressão),reg,10,Winsorização -> MICE,Random Forest,,,False,60.06332713199805,0.42986871283520023
+Diabetes (regressão),reg,10,Mediana + RobustScaler,Regressão Linear,,,False,61.90281462516313,0.39441250959984475
+Diabetes (regressão),reg,10,Mediana + RobustScaler,KNN,,,False,62.27003286076861,0.38720629845532095
+Diabetes (regressão),reg,10,Mediana + RobustScaler,Random Forest,,,False,59.21974983632312,0.44577100832077676
+Diabetes (regressão),reg,11,Limpo (referência),Regressão Linear,,,False,56.830197108692055,0.5511581682888667
+Diabetes (regressão),reg,11,Limpo (referência),KNN,,,False,63.630982664793244,0.43730602927610307
+Diabetes (regressão),reg,11,Limpo (referência),Random Forest,,,False,60.09407227469604,0.49812186981217466
+Diabetes (regressão),reg,11,Média (sem tratar outliers),Regressão Linear,,,False,62.619377665123956,0.4550552215781781
+Diabetes (regressão),reg,11,Média (sem tratar outliers),KNN,,,False,67.47642751862826,0.36723978679908065
+Diabetes (regressão),reg,11,Média (sem tratar outliers),Random Forest,,,False,60.522154167815124,0.49094611489816764
+Diabetes (regressão),reg,11,Mediana (sem tratar outliers),Regressão Linear,,,False,62.75230033196841,0.452739248610585
+Diabetes (regressão),reg,11,Mediana (sem tratar outliers),KNN,,,False,70.47172525311393,0.30981612427134264
+Diabetes (regressão),reg,11,Mediana (sem tratar outliers),Random Forest,,,False,59.264894165527096,0.5118761503693781
+Diabetes (regressão),reg,11,KNN -> Winsorização,Regressão Linear,,,False,57.509353483485114,0.5403661850107293
+Diabetes (regressão),reg,11,KNN -> Winsorização,KNN,,,False,64.80378713522589,0.41637246280863804
+Diabetes (regressão),reg,11,KNN -> Winsorização,Random Forest,,,False,62.42529747355357,0.4584279503396771
+Diabetes (regressão),reg,11,Winsorização -> KNN,Regressão Linear,,,False,58.025113016487346,0.5320849744255159
+Diabetes (regressão),reg,11,Winsorização -> KNN,KNN,,,False,64.12678466349452,0.42850303158226666
+Diabetes (regressão),reg,11,Winsorização -> KNN,Random Forest,,,False,61.820421529176855,0.46887233235303005
+Diabetes (regressão),reg,11,MICE -> Winsorização,Regressão Linear,,,False,58.23650383982002,0.5286694492562298
+Diabetes (regressão),reg,11,MICE -> Winsorização,KNN,,,False,70.70672246331151,0.3052054322869423
+Diabetes (regressão),reg,11,MICE -> Winsorização,Random Forest,,,False,62.568964098992815,0.45593231591650507
+Diabetes (regressão),reg,11,Winsorização -> MICE,Regressão Linear,,,False,60.71437092064509,0.48770749695509275
+Diabetes (regressão),reg,11,Winsorização -> MICE,KNN,,,False,68.32989856273743,0.3511317062288073
+Diabetes (regressão),reg,11,Winsorização -> MICE,Random Forest,,,False,62.804100735325655,0.4518353764682178
+Diabetes (regressão),reg,11,Mediana + RobustScaler,Regressão Linear,,,False,62.7523003319684,0.4527392486105851
+Diabetes (regressão),reg,11,Mediana + RobustScaler,KNN,,,False,65.85173366789724,0.39734407947657924
+Diabetes (regressão),reg,11,Mediana + RobustScaler,Random Forest,,,False,59.39696399294284,0.5096981910858076
+Diabetes (regressão),reg,12,Limpo (referência),Regressão Linear,,,False,56.19229019176143,0.4528184720693913
+Diabetes (regressão),reg,12,Limpo (referência),KNN,,,False,67.03148850449182,0.22136183063049808
+Diabetes (regressão),reg,12,Limpo (referência),Random Forest,,,False,59.2464020290132,0.39172225835877383
+Diabetes (regressão),reg,12,Média (sem tratar outliers),Regressão Linear,,,False,60.99694139907654,0.3552459491536347
+Diabetes (regressão),reg,12,Média (sem tratar outliers),KNN,,,False,68.96716882647749,0.1757427826065251
+Diabetes (regressão),reg,12,Média (sem tratar outliers),Random Forest,,,False,62.33021939938877,0.32675168743813576
+Diabetes (regressão),reg,12,Mediana (sem tratar outliers),Regressão Linear,,,False,61.172052915912715,0.3515386838113769
+Diabetes (regressão),reg,12,Mediana (sem tratar outliers),KNN,,,False,69.10083946695288,0.17254457205845275
+Diabetes (regressão),reg,12,Mediana (sem tratar outliers),Random Forest,,,False,62.958415676629585,0.31311260988804124
+Diabetes (regressão),reg,12,KNN -> Winsorização,Regressão Linear,,,False,57.37604965833213,0.42952154153309796
+Diabetes (regressão),reg,12,KNN -> Winsorização,KNN,,,False,67.24379391102849,0.21642173801711673
+Diabetes (regressão),reg,12,KNN -> Winsorização,Random Forest,,,False,63.7791145665038,0.2950879512701048
+Diabetes (regressão),reg,12,Winsorização -> KNN,Regressão Linear,,,False,57.63918241363334,0.42427699146600206
+Diabetes (regressão),reg,12,Winsorização -> KNN,KNN,,,False,69.43740406082854,0.16446448451147277
+Diabetes (regressão),reg,12,Winsorização -> KNN,Random Forest,,,False,64.10366646992368,0.28789554526289385
+Diabetes (regressão),reg,12,MICE -> Winsorização,Regressão Linear,,,False,57.75555174356529,0.42194995876151997
+Diabetes (regressão),reg,12,MICE -> Winsorização,KNN,,,False,68.82191686230124,0.17921106774206785
+Diabetes (regressão),reg,12,MICE -> Winsorização,Random Forest,,,False,62.362989952290405,0.32604357123156213
+Diabetes (regressão),reg,12,Winsorização -> MICE,Regressão Linear,,,False,57.23203636142513,0.4323817376651323
+Diabetes (regressão),reg,12,Winsorização -> MICE,KNN,,,False,68.59374135723651,0.1846446119560219
+Diabetes (regressão),reg,12,Winsorização -> MICE,Random Forest,,,False,62.130948204675185,0.3310495879468469
+Diabetes (regressão),reg,12,Mediana + RobustScaler,Regressão Linear,,,False,61.172052915912715,0.3515386838113769
+Diabetes (regressão),reg,12,Mediana + RobustScaler,KNN,,,False,68.14633965975396,0.19524621216537086
+Diabetes (regressão),reg,12,Mediana + RobustScaler,Random Forest,,,False,63.047775064640504,0.311161372850808
+Diabetes (regressão),reg,13,Limpo (referência),Regressão Linear,,,False,54.782577488036566,0.43416880284291204
+Diabetes (regressão),reg,13,Limpo (referência),KNN,,,False,55.72369267028191,0.41456087655686447
+Diabetes (regressão),reg,13,Limpo (referência),Random Forest,,,False,53.65114123333349,0.4572999093393235
+Diabetes (regressão),reg,13,Média (sem tratar outliers),Regressão Linear,,,False,53.89039341977837,0.45244887766519526
+Diabetes (regressão),reg,13,Média (sem tratar outliers),KNN,,,False,58.0617923364695,0.3644015323092187
+Diabetes (regressão),reg,13,Média (sem tratar outliers),Random Forest,,,False,54.202469258182425,0.44608884816867544
+Diabetes (regressão),reg,13,Mediana (sem tratar outliers),Regressão Linear,,,False,53.88403329825369,0.45257811354405775
+Diabetes (regressão),reg,13,Mediana (sem tratar outliers),KNN,,,False,60.02895541921253,0.32060313656800554
+Diabetes (regressão),reg,13,Mediana (sem tratar outliers),Random Forest,,,False,53.888930447839,0.4524786061939131
+Diabetes (regressão),reg,13,KNN -> Winsorização,Regressão Linear,,,False,55.27185311009507,0.4240165348327931
+Diabetes (regressão),reg,13,KNN -> Winsorização,KNN,,,False,61.264929437218555,0.2923380569813635
+Diabetes (regressão),reg,13,KNN -> Winsorização,Random Forest,,,False,55.343213316091216,0.42252829698578376
+Diabetes (regressão),reg,13,Winsorização -> KNN,Regressão Linear,,,False,55.342604951249754,0.4225409927267457
+Diabetes (regressão),reg,13,Winsorização -> KNN,KNN,,,False,59.466897343810096,0.3332661185834275
+Diabetes (regressão),reg,13,Winsorização -> KNN,Random Forest,,,False,53.99455235679361,0.4503302270086468
+Diabetes (regressão),reg,13,MICE -> Winsorização,Regressão Linear,,,False,55.552271142566845,0.41815728237087313
+Diabetes (regressão),reg,13,MICE -> Winsorização,KNN,,,False,58.2421261902233,0.36044719623924937
+Diabetes (regressão),reg,13,MICE -> Winsorização,Random Forest,,,False,52.273951102913344,0.4848038370701262
+Diabetes (regressão),reg,13,Winsorização -> MICE,Regressão Linear,,,False,55.83229634073713,0.412276649037837
+Diabetes (regressão),reg,13,Winsorização -> MICE,KNN,,,False,56.070567782291725,0.40724957640736315
+Diabetes (regressão),reg,13,Winsorização -> MICE,Random Forest,,,False,53.95967221512663,0.4510401640685495
+Diabetes (regressão),reg,13,Mediana + RobustScaler,Regressão Linear,,,False,53.88403329825369,0.45257811354405775
+Diabetes (regressão),reg,13,Mediana + RobustScaler,KNN,,,False,61.76837402809942,0.2806598456691145
+Diabetes (regressão),reg,13,Mediana + RobustScaler,Random Forest,,,False,54.02508736375772,0.449708352559961
+Diabetes (regressão),reg,14,Limpo (referência),Regressão Linear,,,False,56.39493436525945,0.5018337972138545
+Diabetes (regressão),reg,14,Limpo (referência),KNN,,,False,62.239182108007206,0.3932331815903254
+Diabetes (regressão),reg,14,Limpo (referência),Random Forest,,,False,59.372410113677944,0.44784192672680245
+Diabetes (regressão),reg,14,Média (sem tratar outliers),Regressão Linear,,,False,60.85961875446762,0.41983366571975034
+Diabetes (regressão),reg,14,Média (sem tratar outliers),KNN,,,False,60.16612840725916,0.43298022978311246
+Diabetes (regressão),reg,14,Média (sem tratar outliers),Random Forest,,,False,57.59104127673284,0.4804780146749352
+Diabetes (regressão),reg,14,Mediana (sem tratar outliers),Regressão Linear,,,False,60.83862287247884,0.4202338983523545
+Diabetes (regressão),reg,14,Mediana (sem tratar outliers),KNN,,,False,62.531137506803255,0.3875273116604919
+Diabetes (regressão),reg,14,Mediana (sem tratar outliers),Random Forest,,,False,57.323968428494005,0.4852853073705766
+Diabetes (regressão),reg,14,KNN -> Winsorização,Regressão Linear,,,False,58.7714423947336,0.4589632468543574
+Diabetes (regressão),reg,14,KNN -> Winsorização,KNN,,,False,60.59557541106855,0.42485692256891605
+Diabetes (regressão),reg,14,KNN -> Winsorização,Random Forest,,,False,57.79845333804943,0.4767291967482148
+Diabetes (regressão),reg,14,Winsorização -> KNN,Regressão Linear,,,False,58.92894982462232,0.4560594045747133
+Diabetes (regressão),reg,14,Winsorização -> KNN,KNN,,,False,60.66614172567511,0.42351658182500196
+Diabetes (regressão),reg,14,Winsorização -> KNN,Random Forest,,,False,58.4113785135193,0.4655722746158526
+Diabetes (regressão),reg,14,MICE -> Winsorização,Regressão Linear,,,False,57.86195205068097,0.475578810451339
+Diabetes (regressão),reg,14,MICE -> Winsorização,KNN,,,False,61.494632078223624,0.40766351465425876
+Diabetes (regressão),reg,14,MICE -> Winsorização,Random Forest,,,False,55.750822873997286,0.5131483648831219
+Diabetes (regressão),reg,14,Winsorização -> MICE,Regressão Linear,,,False,58.33308887043714,0.4670039174719076
+Diabetes (regressão),reg,14,Winsorização -> MICE,KNN,,,False,60.40518575557412,0.4284654126800883
+Diabetes (regressão),reg,14,Winsorização -> MICE,Random Forest,,,False,57.89041673389526,0.47506271466732886
+Diabetes (regressão),reg,14,Mediana + RobustScaler,Regressão Linear,,,False,60.83862287247884,0.4202338983523545
+Diabetes (regressão),reg,14,Mediana + RobustScaler,KNN,,,False,62.32977781933383,0.39146546944092875
+Diabetes (regressão),reg,14,Mediana + RobustScaler,Random Forest,,,False,57.44507754224539,0.4831081206999347
+Diabetes (regressão),reg,15,Limpo (referência),Regressão Linear,,,False,53.11267183793036,0.473247633089351
+Diabetes (regressão),reg,15,Limpo (referência),KNN,,,False,55.32970758420275,0.42835429168486294
+Diabetes (regressão),reg,15,Limpo (referência),Random Forest,,,False,55.917574557207885,0.41614252020427056
+Diabetes (regressão),reg,15,Média (sem tratar outliers),Regressão Linear,,,False,58.6878368322585,0.3568586961449256
+Diabetes (regressão),reg,15,Média (sem tratar outliers),KNN,,,False,56.89847177407812,0.39547898733690834
+Diabetes (regressão),reg,15,Média (sem tratar outliers),Random Forest,,,False,54.64353421566862,0.44244494349011276
+Diabetes (regressão),reg,15,Mediana (sem tratar outliers),Regressão Linear,,,False,58.912402712462786,0.35192738761318965
+Diabetes (regressão),reg,15,Mediana (sem tratar outliers),KNN,,,False,54.978051669857614,0.43559755354122476
+Diabetes (regressão),reg,15,Mediana (sem tratar outliers),Random Forest,,,False,55.24029929467629,0.430200264582285
+Diabetes (regressão),reg,15,KNN -> Winsorização,Regressão Linear,,,False,53.86088577569738,0.4583020648883912
+Diabetes (regressão),reg,15,KNN -> Winsorização,KNN,,,False,56.13312318762419,0.4116325878240128
+Diabetes (regressão),reg,15,KNN -> Winsorização,Random Forest,,,False,57.91800595916364,0.3736206960377684
+Diabetes (regressão),reg,15,Winsorização -> KNN,Regressão Linear,,,False,54.23797565585149,0.4506904607320418
+Diabetes (regressão),reg,15,Winsorização -> KNN,KNN,,,False,57.35059569932704,0.3858335849399581
+Diabetes (regressão),reg,15,Winsorização -> KNN,Random Forest,,,False,56.74495959862536,0.398736584379108
+Diabetes (regressão),reg,15,MICE -> Winsorização,Regressão Linear,,,False,57.35931686959529,0.3856467810517116
+Diabetes (regressão),reg,15,MICE -> Winsorização,KNN,,,False,54.75286101633123,0.4402116806066343
+Diabetes (regressão),reg,15,MICE -> Winsorização,Random Forest,,,False,55.229459748038,0.4304238609387552
+Diabetes (regressão),reg,15,Winsorização -> MICE,Regressão Linear,,,False,55.21220552497877,0.4307796876543968
+Diabetes (regressão),reg,15,Winsorização -> MICE,KNN,,,False,57.8600801259422,0.3748729973996955
+Diabetes (regressão),reg,15,Winsorização -> MICE,Random Forest,,,False,59.47514355385685,0.33948726524658546
+Diabetes (regressão),reg,15,Mediana + RobustScaler,Regressão Linear,,,False,58.912402712462786,0.35192738761318954
+Diabetes (regressão),reg,15,Mediana + RobustScaler,KNN,,,False,58.57144470933209,0.3594071748898806
+Diabetes (regressão),reg,15,Mediana + RobustScaler,Random Forest,,,False,55.08728246586215,0.43335260778258833
+Diabetes (regressão),reg,16,Limpo (referência),Regressão Linear,,,False,58.85853566868085,0.47769855025882113
+Diabetes (regressão),reg,16,Limpo (referência),KNN,,,False,67.91934181425202,0.304512606593656
+Diabetes (regressão),reg,16,Limpo (referência),Random Forest,,,False,59.60412604302981,0.464382233905708
+Diabetes (regressão),reg,16,Média (sem tratar outliers),Regressão Linear,,,False,61.230505239083136,0.4347533319725807
+Diabetes (regressão),reg,16,Média (sem tratar outliers),KNN,,,False,64.93290232625736,0.36432964945531077
+Diabetes (regressão),reg,16,Média (sem tratar outliers),Random Forest,,,False,56.89976636843033,0.5118837216433807
+Diabetes (regressão),reg,16,Mediana (sem tratar outliers),Regressão Linear,,,False,61.207530202297995,0.43517743843772916
+Diabetes (regressão),reg,16,Mediana (sem tratar outliers),KNN,,,False,65.64230022590135,0.35036426385806174
+Diabetes (regressão),reg,16,Mediana (sem tratar outliers),Random Forest,,,False,56.3281850749213,0.5216411187866051
+Diabetes (regressão),reg,16,KNN -> Winsorização,Regressão Linear,,,False,57.291855266750694,0.5051334521577127
+Diabetes (regressão),reg,16,KNN -> Winsorização,KNN,,,False,68.41992191084198,0.2942230455716006
+Diabetes (regressão),reg,16,KNN -> Winsorização,Random Forest,,,False,56.68093753370041,0.5156309609466155
+Diabetes (regressão),reg,16,Winsorização -> KNN,Regressão Linear,,,False,57.61780174886621,0.4994866164608127
+Diabetes (regressão),reg,16,Winsorização -> KNN,KNN,,,False,68.54549666303363,0.29162996755210835
+Diabetes (regressão),reg,16,Winsorização -> KNN,Random Forest,,,False,56.56311495740144,0.5176425823237063
+Diabetes (regressão),reg,16,MICE -> Winsorização,Regressão Linear,,,False,57.684611967315355,0.4983252116636031
+Diabetes (regressão),reg,16,MICE -> Winsorização,KNN,,,False,65.4275998877207,0.3546069218305008
+Diabetes (regressão),reg,16,MICE -> Winsorização,Random Forest,,,False,58.67286075113267,0.4809886530062848
+Diabetes (regressão),reg,16,Winsorização -> MICE,Regressão Linear,,,False,57.56738886873856,0.5003620848713037
+Diabetes (regressão),reg,16,Winsorização -> MICE,KNN,,,False,64.63369776840905,0.3701743678702325
+Diabetes (regressão),reg,16,Winsorização -> MICE,Random Forest,,,False,60.154153863782916,0.45445124420461336
+Diabetes (regressão),reg,16,Mediana + RobustScaler,Regressão Linear,,,False,61.207530202298,0.43517743843772905
+Diabetes (regressão),reg,16,Mediana + RobustScaler,KNN,,,False,66.44060720458752,0.33446712854296223
+Diabetes (regressão),reg,16,Mediana + RobustScaler,Random Forest,,,False,56.276807887575124,0.5225133473362087
+Diabetes (regressão),reg,17,Limpo (referência),Regressão Linear,,,False,55.15958738748602,0.4653088132347175
+Diabetes (regressão),reg,17,Limpo (referência),KNN,,,False,59.83025864580614,0.3709245040693008
+Diabetes (regressão),reg,17,Limpo (referência),Random Forest,,,False,53.74088024048877,0.4924596681664324
+Diabetes (regressão),reg,17,Média (sem tratar outliers),Regressão Linear,,,False,56.360719358609515,0.44176885487195494
+Diabetes (regressão),reg,17,Média (sem tratar outliers),KNN,,,False,61.238434537973404,0.34096395503269705
+Diabetes (regressão),reg,17,Média (sem tratar outliers),Random Forest,,,False,55.87497799700161,0.4513495518257301
+Diabetes (regressão),reg,17,Mediana (sem tratar outliers),Regressão Linear,,,False,56.39230676990008,0.44114295732439923
+Diabetes (regressão),reg,17,Mediana (sem tratar outliers),KNN,,,False,60.511712654832806,0.3565128217518643
+Diabetes (regressão),reg,17,Mediana (sem tratar outliers),Random Forest,,,False,56.43937603897808,0.440209639569203
+Diabetes (regressão),reg,17,KNN -> Winsorização,Regressão Linear,,,False,54.695478121409835,0.4742686755251738
+Diabetes (regressão),reg,17,KNN -> Winsorização,KNN,,,False,58.65724320534615,0.3953496563424692
+Diabetes (regressão),reg,17,KNN -> Winsorização,Random Forest,,,False,55.24430607206012,0.46366510549074347
+Diabetes (regressão),reg,17,Winsorização -> KNN,Regressão Linear,,,False,54.93068925718549,0.469737268035342
+Diabetes (regressão),reg,17,Winsorização -> KNN,KNN,,,False,59.20885932490501,0.3839238494475732
+Diabetes (regressão),reg,17,Winsorização -> KNN,Random Forest,,,False,55.59084203396377,0.4569153689061475
+Diabetes (regressão),reg,17,MICE -> Winsorização,Regressão Linear,,,False,55.29450154026432,0.46269002539097237
+Diabetes (regressão),reg,17,MICE -> Winsorização,KNN,,,False,57.46418825956586,0.41969600484435177
+Diabetes (regressão),reg,17,MICE -> Winsorização,Random Forest,,,False,55.00089872129705,0.4683808949366104
+Diabetes (regressão),reg,17,Winsorização -> MICE,Regressão Linear,,,False,54.21008154720463,0.4835585055142422
+Diabetes (regressão),reg,17,Winsorização -> MICE,KNN,,,False,59.17876575081195,0.38454994567470213
+Diabetes (regressão),reg,17,Winsorização -> MICE,Random Forest,,,False,57.095002217317486,0.4271285270860121
+Diabetes (regressão),reg,17,Mediana + RobustScaler,Regressão Linear,,,False,56.39230676990008,0.44114295732439923
+Diabetes (regressão),reg,17,Mediana + RobustScaler,KNN,,,False,57.184379275136905,0.4253335663897422
+Diabetes (regressão),reg,17,Mediana + RobustScaler,Random Forest,,,False,56.53299525614735,0.43835098682149054
+Diabetes (regressão),reg,18,Limpo (referência),Regressão Linear,,,False,53.8925152586681,0.5230035595104146
+Diabetes (regressão),reg,18,Limpo (referência),KNN,,,False,63.1901224792876,0.34422232785420503
+Diabetes (regressão),reg,18,Limpo (referência),Random Forest,,,False,60.85837244160084,0.39172649663470294
+Diabetes (regressão),reg,18,Média (sem tratar outliers),Regressão Linear,,,False,59.0055193307861,0.4282008496301549
+Diabetes (regressão),reg,18,Média (sem tratar outliers),KNN,,,False,67.29773594377373,0.2561949219439006
+Diabetes (regressão),reg,18,Média (sem tratar outliers),Random Forest,,,False,62.991762786473664,0.34833296053215645
+Diabetes (regressão),reg,18,Mediana (sem tratar outliers),Regressão Linear,,,False,59.19745301033348,0.42447489280486395
+Diabetes (regressão),reg,18,Mediana (sem tratar outliers),KNN,,,False,68.273591587602,0.23446732689688798
+Diabetes (regressão),reg,18,Mediana (sem tratar outliers),Random Forest,,,False,64.60137770592637,0.3146036435105156
+Diabetes (regressão),reg,18,KNN -> Winsorização,Regressão Linear,,,False,55.85001233883653,0.487723093491117
+Diabetes (regressão),reg,18,KNN -> Winsorização,KNN,,,False,68.9856474121406,0.21841589200685207
+Diabetes (regressão),reg,18,KNN -> Winsorização,Random Forest,,,False,61.112224500983814,0.38664146016762213
+Diabetes (regressão),reg,18,Winsorização -> KNN,Regressão Linear,,,False,55.952159387753596,0.4858475190956081
+Diabetes (regressão),reg,18,Winsorização -> KNN,KNN,,,False,69.24384503468862,0.2125543594184972
+Diabetes (regressão),reg,18,Winsorização -> KNN,Random Forest,,,False,61.448644784605804,0.3798698455047763
+Diabetes (regressão),reg,18,MICE -> Winsorização,Regressão Linear,,,False,56.35790481889562,0.47836357481897807
+Diabetes (regressão),reg,18,MICE -> Winsorização,KNN,,,False,68.31581461357091,0.23352016416197985
+Diabetes (regressão),reg,18,MICE -> Winsorização,Random Forest,,,False,61.44020300963093,0.38004021995802373
+Diabetes (regressão),reg,18,Winsorização -> MICE,Regressão Linear,,,False,56.32087482828543,0.479048832588282
+Diabetes (regressão),reg,18,Winsorização -> MICE,KNN,,,False,63.30213266549556,0.34189541731803863
+Diabetes (regressão),reg,18,Winsorização -> MICE,Random Forest,,,False,62.272278635570785,0.36313446574241715
+Diabetes (regressão),reg,18,Mediana + RobustScaler,Regressão Linear,,,False,59.19745301033348,0.42447489280486395
+Diabetes (regressão),reg,18,Mediana + RobustScaler,KNN,,,False,66.14881150223256,0.2813749982614917
+Diabetes (regressão),reg,18,Mediana + RobustScaler,Random Forest,,,False,64.8360297182366,0.30961546117524197
+Diabetes (regressão),reg,19,Limpo (referência),Regressão Linear,,,False,55.18093125527186,0.43144817549815784
+Diabetes (regressão),reg,19,Limpo (referência),KNN,,,False,62.2654516258046,0.27608714051289396
+Diabetes (regressão),reg,19,Limpo (referência),Random Forest,,,False,61.30832800449517,0.2981715794950004
+Diabetes (regressão),reg,19,Média (sem tratar outliers),Regressão Linear,,,False,59.2359521038149,0.3448167996804059
+Diabetes (regressão),reg,19,Média (sem tratar outliers),KNN,,,False,58.24806686262715,0.36648771716035633
+Diabetes (regressão),reg,19,Média (sem tratar outliers),Random Forest,,,False,61.111577930395946,0.3026689529532527
+Diabetes (regressão),reg,19,Mediana (sem tratar outliers),Regressão Linear,,,False,58.793865975211894,0.3545597532389877
+Diabetes (regressão),reg,19,Mediana (sem tratar outliers),KNN,,,False,59.03780616173824,0.3491926815190026
+Diabetes (regressão),reg,19,Mediana (sem tratar outliers),Random Forest,,,False,61.34703103281652,0.29728519228200556
+Diabetes (regressão),reg,19,KNN -> Winsorização,Regressão Linear,,,False,57.726642212612916,0.3777790928223207
+Diabetes (regressão),reg,19,KNN -> Winsorização,KNN,,,False,61.458892674061445,0.2947201619233778
+Diabetes (regressão),reg,19,KNN -> Winsorização,Random Forest,,,False,60.234395770478066,0.32254395434713834
+Diabetes (regressão),reg,19,Winsorização -> KNN,Regressão Linear,,,False,57.52138452635239,0.38219606774678583
+Diabetes (regressão),reg,19,Winsorização -> KNN,KNN,,,False,60.91313672405904,0.30719033979120225
+Diabetes (regressão),reg,19,Winsorização -> KNN,Random Forest,,,False,61.787279276976804,0.2871631366196412
+Diabetes (regressão),reg,19,MICE -> Winsorização,Regressão Linear,,,False,58.15348868744357,0.36854333188983546
+Diabetes (regressão),reg,19,MICE -> Winsorização,KNN,,,False,58.09465183154617,0.36982043945703047
+Diabetes (regressão),reg,19,MICE -> Winsorização,Random Forest,,,False,60.95273962398387,0.3062891814421884
+Diabetes (regressão),reg,19,Winsorização -> MICE,Regressão Linear,,,False,56.92548545118438,0.39493017893135973
+Diabetes (regressão),reg,19,Winsorização -> MICE,KNN,,,False,61.21391310719106,0.3003315482238289
+Diabetes (regressão),reg,19,Winsorização -> MICE,Random Forest,,,False,60.07522038044803,0.3261197135936137
+Diabetes (regressão),reg,19,Mediana + RobustScaler,Regressão Linear,,,False,58.793865975211894,0.3545597532389877
+Diabetes (regressão),reg,19,Mediana + RobustScaler,KNN,,,False,59.373265546491,0.34177575008092587
+Diabetes (regressão),reg,19,Mediana + RobustScaler,Random Forest,,,False,61.332586703393844,0.297616065644591

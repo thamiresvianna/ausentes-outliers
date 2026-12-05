@@ -13,8 +13,10 @@ from sklearn.model_selection import train_test_split
 from sklearn.neighbors import KNeighborsClassifier, KNeighborsRegressor
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import RobustScaler, StandardScaler
+from sklearn.experimental import enable_iterative_imputer
+from sklearn.impute import SimpleImputer, KNNImputer, IterativeImputer
 from .corruption import injetar_ausentes, injetar_outliers
-from .treatments import (ESTRATEGIAS_AUSENTES, ESTRATEGIAS_OUTLIERS, tratar_ausentes, tratar_outliers)
+from .treatments import (ESTRATEGIAS_AUSENTES, ESTRATEGIAS_OUTLIERS, tratar_ausentes, tratar_outliers, winsorizar)
 
 # Carregamento dos datasets
 DATASETS = {
@@ -139,5 +141,58 @@ def rodar_outliers(repeticoes=20, taxas=(0.0, 0.05, 0.10, 0.20), verbose=True):
 
             if verbose:
                 print(f"[outliers] {nome} repetição {repeticao + 1}/{repeticoes}", flush=True)
+
+    return pd.DataFrame(linhas)
+
+# Função auxiliar para imputar valores ausentes nos pipelines combinados
+def _imputar(tipo, X, semente):
+    imputadores = {
+        "Média": SimpleImputer(strategy="mean"),
+        "Mediana": SimpleImputer(strategy="median"),
+        "KNN": KNNImputer(n_neighbors=5),
+        "MICE": IterativeImputer(max_iter=10, random_state=semente)
+    }
+    return imputadores[tipo].fit_transform(X)
+
+# Definição dos pipelines que combinam estratégias de tratamento de dados ausentes e outliers
+PIPELINES_COMBINADOS = {
+    "Média (sem tratar outliers)": lambda X, s: (_imputar("Média", X, s), False),
+    "Mediana (sem tratar outliers)": lambda X, s: (_imputar("Mediana", X, s), False),
+    "KNN -> Winsorização": lambda X, s: (winsorizar(_imputar("KNN", X, s)), False),
+    "Winsorização -> KNN": lambda X, s: (_imputar("KNN", winsorizar(X), s), False),
+    "MICE -> Winsorização": lambda X, s: (winsorizar(_imputar("MICE", X, s)), False),
+    "Winsorização -> MICE": lambda X, s: (_imputar("MICE", winsorizar(X), s), False),
+    "Mediana + RobustScaler": lambda X, s: (_imputar("Mediana", X, s), True),
+}
+
+# Função do terceiro experimento: ausentes e outliers juntos
+def rodar_combinado(repeticoes=20, taxa_ausentes=0.2, taxa_outliers=0.1, verbose=True):
+    linhas = []
+
+    for nome in DATASETS:
+        tarefa, X, y = carregar(nome)
+
+        for repeticao in range(repeticoes):
+            X_tr, X_te, y_tr, y_te = dividir(tarefa, X, y, repeticao)
+
+            rng = np.random.default_rng(30_000 + repeticao)
+            X_outliers, _ = injetar_outliers(X_tr, taxa_outliers, rng)
+            Xc = injetar_ausentes(X_outliers, taxa_ausentes, "MCAR", rng)
+
+            cenarios = [("Limpo (referência)", X_tr, False)]
+            for nome_pipeline, funcao in PIPELINES_COMBINADOS.items():
+                Xt, robusto = funcao(Xc, repeticao)
+                cenarios.append((nome_pipeline, Xt, robusto))
+
+            for nome_pipeline, Xt, robusto in cenarios:
+                for nome_modelo, modelo in criar_modelos(tarefa, repeticao).items():
+                    r = treinar_avaliar(tarefa, modelo, Xt, y_tr, X_te, y_te, robusto=robusto)
+                    linhas.append({
+                            "dataset": nome, "tarefa": tarefa, "repeticao": repeticao,
+                            "pipeline": nome_pipeline, "modelo": nome_modelo, **r
+                        })
+
+            if verbose:
+                print(f"[combinado] {nome} repetição {repeticao + 1}/{repeticoes}", flush=True)
 
     return pd.DataFrame(linhas)
