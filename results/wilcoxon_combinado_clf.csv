@@ -1,0 +1,22 @@
+modelo,pipeline,referencia,dif_media,p_valor
+KNN,KNN -> Winsorização,Média (sem tratar outliers),-0.004355239488219431,0.02763310102872767
+KNN,Limpo (referência),Média (sem tratar outliers),0.0038880310390064622,0.04753061590576121
+KNN,MICE -> Winsorização,Média (sem tratar outliers),0.0016315782177685866,0.4143312335768291
+KNN,Mediana (sem tratar outliers),Média (sem tratar outliers),-0.0004836161589921673,0.6566419342620566
+KNN,Mediana + RobustScaler,Média (sem tratar outliers),-0.0011662531546839106,0.4631068149666542
+KNN,Winsorização -> KNN,Média (sem tratar outliers),-0.003496298083978361,0.09940318861542288
+KNN,Winsorização -> MICE,Média (sem tratar outliers),0.002737469803409981,0.061083946989988924
+Random Forest,KNN -> Winsorização,Média (sem tratar outliers),-0.00014352736762824337,0.836138661741041
+Random Forest,Limpo (referência),Média (sem tratar outliers),0.004308983424620239,0.021484375
+Random Forest,MICE -> Winsorização,Média (sem tratar outliers),0.001003778660505722,0.44450890263539566
+Random Forest,Mediana (sem tratar outliers),Média (sem tratar outliers),-0.00043319164426554037,0.9057940914405992
+Random Forest,Mediana + RobustScaler,Média (sem tratar outliers),-0.00043319164426554037,0.9057940914405992
+Random Forest,Winsorização -> KNN,Média (sem tratar outliers),0.0005497964529164901,0.7760687891250492
+Random Forest,Winsorização -> MICE,Média (sem tratar outliers),0.003423348355155098,0.0078865953131446
+Regressão Logística,KNN -> Winsorização,Média (sem tratar outliers),0.006383461096932918,0.017582795345746867
+Regressão Logística,Limpo (referência),Média (sem tratar outliers),0.010188288953875769,0.002068522100948759
+Regressão Logística,MICE -> Winsorização,Média (sem tratar outliers),0.005899123716419608,0.009554371794821926
+Regressão Logística,Mediana (sem tratar outliers),Média (sem tratar outliers),0.0006008051922979374,0.7959872153886274
+Regressão Logística,Mediana + RobustScaler,Média (sem tratar outliers),0.0009679578740330097,0.9479148130096964
+Regressão Logística,Winsorização -> KNN,Média (sem tratar outliers),0.004823160460365716,0.07015661401800452
+Regressão Logística,Winsorização -> MICE,Média (sem tratar outliers),0.008679382633751564,0.001504418280834305

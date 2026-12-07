@@ -1,0 +1,25 @@
+dataset,pipeline,modelo,media,dp,n
+Diabetes (regressão),KNN -> Winsorização,KNN,61.31713377214444,3.622264500249945,20
+Diabetes (regressão),KNN -> Winsorização,Random Forest,58.142607750689294,2.5038813088634964,20
+Diabetes (regressão),KNN -> Winsorização,Regressão Linear,55.466619016196645,2.6944506196345377,20
+Diabetes (regressão),Limpo (referência),KNN,60.87131089078368,3.5472020757002656,20
+Diabetes (regressão),Limpo (referência),Random Forest,58.011052526175185,2.66649987062391,20
+Diabetes (regressão),Limpo (referência),Regressão Linear,54.87134367707241,2.2903793563841135,20
+Diabetes (regressão),MICE -> Winsorização,KNN,61.32231823371991,4.625588313762033,20
+Diabetes (regressão),MICE -> Winsorização,Random Forest,58.15302560824642,2.9756917592125705,20
+Diabetes (regressão),MICE -> Winsorização,Regressão Linear,56.23561680565581,2.2330762483778877,20
+Diabetes (regressão),Mediana (sem tratar outliers),KNN,61.539357118387514,4.420102731456938,20
+Diabetes (regressão),Mediana (sem tratar outliers),Random Forest,58.30865759390965,2.74293592298491,20
+Diabetes (regressão),Mediana (sem tratar outliers),Regressão Linear,58.74262462513823,3.464035695986532,20
+Diabetes (regressão),Mediana + RobustScaler,KNN,61.40461048977189,3.523103474265318,20
+Diabetes (regressão),Mediana + RobustScaler,Random Forest,58.333992657425526,2.7686548910298585,20
+Diabetes (regressão),Mediana + RobustScaler,Regressão Linear,58.74262462513823,3.4640356959865337,20
+Diabetes (regressão),Média (sem tratar outliers),KNN,61.31726759648764,4.03562917990427,20
+Diabetes (regressão),Média (sem tratar outliers),Random Forest,58.14118928789079,2.5915264637160296,20
+Diabetes (regressão),Média (sem tratar outliers),Regressão Linear,58.73007172939757,3.436537701317419,20
+Diabetes (regressão),Winsorização -> KNN,KNN,61.52481403104874,3.796279783060436,20
+Diabetes (regressão),Winsorização -> KNN,Random Forest,58.2689898329845,2.680482375113161,20
+Diabetes (regressão),Winsorização -> KNN,Regressão Linear,55.59451896114471,2.7346489034220416,20
+Diabetes (regressão),Winsorização -> MICE,KNN,60.84756888093673,3.761840613016789,20
+Diabetes (regressão),Winsorização -> MICE,Random Forest,58.74305019679217,2.5810256636746383,20
+Diabetes (regressão),Winsorização -> MICE,Regressão Linear,56.09178639550074,2.6360549633081547,20

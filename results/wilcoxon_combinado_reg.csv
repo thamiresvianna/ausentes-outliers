@@ -1,0 +1,22 @@
+modelo,pipeline,referencia,dif_media,p_valor
+KNN,KNN -> Winsorização,Média (sem tratar outliers),-0.00013382434320092785,0.956329345703125
+KNN,Limpo (referência),Média (sem tratar outliers),-0.4459567057039525,0.5458755493164062
+KNN,MICE -> Winsorização,Média (sem tratar outliers),0.0050506372322765,0.9854354858398438
+KNN,Mediana (sem tratar outliers),Média (sem tratar outliers),0.22208952189987485,0.49800872802734375
+KNN,Mediana + RobustScaler,Média (sem tratar outliers),0.08734289328426073,0.8408222198486328
+KNN,Winsorização -> KNN,Média (sem tratar outliers),0.20754643456110705,0.6476554870605469
+KNN,Winsorização -> MICE,Média (sem tratar outliers),-0.46969871555090525,0.3299827575683594
+Random Forest,KNN -> Winsorização,Média (sem tratar outliers),0.00141846279851201,0.956329345703125
+Random Forest,Limpo (referência),Média (sem tratar outliers),-0.13013676171560107,0.7841262817382812
+Random Forest,MICE -> Winsorização,Média (sem tratar outliers),0.0118363203556342,0.956329345703125
+Random Forest,Mediana (sem tratar outliers),Média (sem tratar outliers),0.16746830601886628,0.26109886169433594
+Random Forest,Mediana + RobustScaler,Média (sem tratar outliers),0.19280336953473914,0.2305126190185547
+Random Forest,Winsorização -> KNN,Média (sem tratar outliers),0.12780054509371758,0.5705966949462891
+Random Forest,Winsorização -> MICE,Média (sem tratar outliers),0.6018609089013814,0.15364646911621094
+Regressão Linear,KNN -> Winsorização,Média (sem tratar outliers),-3.2634527132009294,3.814697265625e-06
+Regressão Linear,Limpo (referência),Média (sem tratar outliers),-3.858728052325161,9.5367431640625e-06
+Regressão Linear,MICE -> Winsorização,Média (sem tratar outliers),-2.4944549237417695,4.76837158203125e-05
+Regressão Linear,Mediana (sem tratar outliers),Média (sem tratar outliers),0.012552895740648395,0.5216732025146484
+Regressão Linear,Mediana + RobustScaler,Média (sem tratar outliers),0.012552895740650882,0.5216732025146484
+Regressão Linear,Winsorização -> KNN,Média (sem tratar outliers),-3.1355527682528663,9.5367431640625e-06
+Regressão Linear,Winsorização -> MICE,Média (sem tratar outliers),-2.638285333896831,1.9073486328125e-05

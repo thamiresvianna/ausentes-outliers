@@ -1,0 +1,25 @@
+dataset,pipeline,modelo,media,dp,n
+Breast Cancer (classificação),KNN -> Winsorização,KNN,0.9645221382989912,0.012218217766024265,20
+Breast Cancer (classificação),KNN -> Winsorização,Random Forest,0.9617266982344528,0.012388451813166137,20
+Breast Cancer (classificação),KNN -> Winsorização,Regressão Logística,0.9757894589300665,0.009366997371026172,20
+Breast Cancer (classificação),Limpo (referência),KNN,0.972765408826217,0.009694819513724057,20
+Breast Cancer (classificação),Limpo (referência),Random Forest,0.9661792090267014,0.011863255420216523,20
+Breast Cancer (classificação),Limpo (referência),Regressão Logística,0.9795942867870094,0.00923558228882551,20
+Breast Cancer (classificação),MICE -> Winsorização,KNN,0.9705089560049792,0.008471436651880701,20
+Breast Cancer (classificação),MICE -> Winsorização,Random Forest,0.9628740042625867,0.012744186185361864,20
+Breast Cancer (classificação),MICE -> Winsorização,Regressão Logística,0.9753051215495532,0.011487232920117014,20
+Breast Cancer (classificação),Mediana (sem tratar outliers),KNN,0.9683937616282184,0.011678186609335534,20
+Breast Cancer (classificação),Mediana (sem tratar outliers),Random Forest,0.9614370339578155,0.012847592743522164,20
+Breast Cancer (classificação),Mediana (sem tratar outliers),Regressão Logística,0.9700068030254314,0.014385375567222625,20
+Breast Cancer (classificação),Mediana + RobustScaler,KNN,0.9677111246325267,0.007797107954123942,20
+Breast Cancer (classificação),Mediana + RobustScaler,Random Forest,0.9614370339578155,0.012847592743522164,20
+Breast Cancer (classificação),Mediana + RobustScaler,Regressão Logística,0.9703739557071666,0.01471639161363072,20
+Breast Cancer (classificação),Média (sem tratar outliers),KNN,0.9688773777872106,0.011162611701138846,20
+Breast Cancer (classificação),Média (sem tratar outliers),Random Forest,0.961870225602081,0.010746535135444237,20
+Breast Cancer (classificação),Média (sem tratar outliers),Regressão Logística,0.9694059978331335,0.012264716586072266,20
+Breast Cancer (classificação),Winsorização -> KNN,KNN,0.9653810797032323,0.012855419301002728,20
+Breast Cancer (classificação),Winsorização -> KNN,Random Forest,0.9624200220549974,0.012240679247424665,20
+Breast Cancer (classificação),Winsorização -> KNN,Regressão Logística,0.9742291582934992,0.011285718325328223,20
+Breast Cancer (classificação),Winsorização -> MICE,KNN,0.9716148475906206,0.010656240675808053,20
+Breast Cancer (classificação),Winsorização -> MICE,Random Forest,0.9652935739572361,0.012438126979637901,20
+Breast Cancer (classificação),Winsorização -> MICE,Regressão Logística,0.9780853804668851,0.010064508353236207,20

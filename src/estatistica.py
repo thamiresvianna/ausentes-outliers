@@ -11,12 +11,12 @@ def resumir(df, chaves, metrica):
     return (df.groupby(chaves)[metrica].agg(media="mean", dp="std", n="count").reset_index())
 
 # Função para a realização do teste de Friedman
-def friedman_tabela(df, chaves, metrica):
+def friedman_tabela(df, chaves, metrica, coluna="estrategia"):
     linhas = []
 
     for grupo, sub in df.groupby(chaves):
         grupo = grupo if isinstance(grupo, tuple) else (grupo,)
-        tabela = sub.pivot_table(index="repeticao", columns="estrategia", values=metrica)
+        tabela = sub.pivot_table(index="repeticao", columns=coluna, values=metrica)
 
         if tabela.shape[1] < 3:
             continue
@@ -30,12 +30,12 @@ def friedman_tabela(df, chaves, metrica):
     return pd.DataFrame(linhas)
 
 # Função para a realização do teste de Wilcoxon contra uma referência
-def wilcoxon_contra(df, chaves, metrica, referencia):
+def wilcoxon_contra(df, chaves, metrica, referencia, coluna="estrategia"):
     linhas = []
 
     for grupo, sub in df.groupby(chaves):
         grupo = grupo if isinstance(grupo, tuple) else (grupo,)
-        tabela = sub.pivot_table(index="repeticao", columns="estrategia", values=metrica)
+        tabela = sub.pivot_table(index="repeticao", columns=coluna, values=metrica)
 
         if referencia not in tabela.columns:
             continue
@@ -45,6 +45,6 @@ def wilcoxon_contra(df, chaves, metrica, referencia):
                 continue
             dif = (tabela[estrategia] - tabela[referencia]).dropna()
             p = 1.0 if (dif == 0).all() else wilcoxon(dif).pvalue
-            linhas.append({**dict(zip(chaves, grupo)), "estrategia": estrategia, "referencia": referencia, "dif_media": dif.mean(), "p_valor": p})
+            linhas.append({**dict(zip(chaves, grupo)), coluna: estrategia, "referencia": referencia, "dif_media": dif.mean(), "p_valor": p})
     
     return pd.DataFrame(linhas)

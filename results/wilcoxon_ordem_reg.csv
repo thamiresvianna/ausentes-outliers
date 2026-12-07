@@ -1,0 +1,7 @@
+modelo,pipeline,referencia,dif_media,p_valor
+KNN,Winsorização -> KNN,KNN -> Winsorização,0.207680258904308,0.34881019592285156
+Random Forest,Winsorização -> KNN,KNN -> Winsorização,0.1263820822952056,0.5705966949462891
+Regressão Linear,Winsorização -> KNN,KNN -> Winsorização,0.12789994494806364,0.05316925048828125
+KNN,Winsorização -> MICE,MICE -> Winsorização,-0.47474935278318176,0.34881019592285156
+Random Forest,Winsorização -> MICE,MICE -> Winsorização,0.5900245885457472,0.1893482208251953
+Regressão Linear,Winsorização -> MICE,MICE -> Winsorização,-0.14383041015506137,0.3299827575683594
