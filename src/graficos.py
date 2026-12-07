@@ -98,7 +98,7 @@ def grafico_ausentes(ausentes, dataset, caminho):
                     "▲/▼ na borda = valor fora da escala do gráfico", y=1.01)
     elementos_legenda, textos_legenda = eixos[0, 0].get_legend_handles_labels()
     figura.legend(elementos_legenda, textos_legenda, loc="lower center", ncol=len(estrategias), bbox_to_anchor=(0.5, -0.02))
-    figura.tight_layout(rect=[0, 0.04, 1, 0.96])
+    figura.subplots_adjust(left=0.1, right=0.98, top=0.88, bottom=0.12, hspace=0.25, wspace=0.25)
     figura.savefig(caminho)
     plt.close(figura)
 
@@ -155,7 +155,8 @@ def grafico_outliers(outliers, dataset, caminho):
 
         for k, est in enumerate(estrategias):
             media = (dados_dataset[(dados_dataset.modelo == modelo) & (dados_dataset.estrategia == est)]).groupby("taxa")[metrica].mean()
-            eixo.plot(media.index * 100, media.values, marker=MARCADORES[k], color=PALETA[k], lw=2, ms=5, label=est)
+            estilo = "--" if est == "RobustScaler" else "-"
+            eixo.plot(media.index * 100, media.values, marker=MARCADORES[k], color=PALETA[k], lw=2, ms=5, ls=estilo, label=est)
 
         eixo.set_title(modelo, fontweight="bold")
         eixo.set_xlabel("% de linhas com outliers no treino")
@@ -181,6 +182,7 @@ def grafico_linhas_removidas(outliers, caminho):
     figura, eixos = plt.subplots(1, 2, figsize=(9, 3), sharey=True)
 
     for eixo, dataset in zip(eixos, dados.dataset.unique()):
+        eixo.set_axisbelow(True)
         parte = dados[dados.dataset == dataset]
         taxas = sorted(parte.taxa.unique())
         largura = 0.8 / len(metodos)
