@@ -11,7 +11,7 @@ taxa,modelo,estrategia,referencia,dif_media,p_valor
 0.05,Random Forest,Z-score (remoção),Nenhum,0.3074189437634818,0.20244979858398438
 0.05,Regressão Linear,IQR (remoção),Nenhum,-1.3978219484799985,0.01923370361328125
 0.05,Regressão Linear,Isolation Forest,Nenhum,-1.688965200446764,0.002712249755859375
-0.05,Regressão Linear,RobustScaler,Nenhum,-1.4210854715202005e-15,0.7438290236418996
+0.05,Regressão Linear,RobustScaler,Nenhum,-1.4210854715202005e-15,1.0
 0.05,Regressão Linear,Winsorização,Nenhum,-1.6754939676165583,4.76837158203125e-05
 0.05,Regressão Linear,Z-score (remoção),Nenhum,-1.63214410045118,0.0031528472900390625
 0.1,KNN,IQR (remoção),Nenhum,0.0787246586836993,0.8408222198486328
@@ -26,7 +26,7 @@ taxa,modelo,estrategia,referencia,dif_media,p_valor
 0.1,Random Forest,Z-score (remoção),Nenhum,-0.03594324096982575,0.9272785186767578
 0.1,Regressão Linear,IQR (remoção),Nenhum,-3.660244845935414,1.9073486328125e-06
 0.1,Regressão Linear,Isolation Forest,Nenhum,-3.729209385040066,1.9073486328125e-06
-0.1,Regressão Linear,RobustScaler,Nenhum,3.552713678800501e-15,0.06674355431693435
+0.1,Regressão Linear,RobustScaler,Nenhum,3.552713678800501e-15,1.0
 0.1,Regressão Linear,Winsorização,Nenhum,-3.740894121761218,1.9073486328125e-06
 0.1,Regressão Linear,Z-score (remoção),Nenhum,-3.8663011372283465,1.9073486328125e-06
 0.2,KNN,IQR (remoção),Nenhum,0.2223514422538287,0.3299827575683594
@@ -41,6 +41,6 @@ taxa,modelo,estrategia,referencia,dif_media,p_valor
 0.2,Random Forest,Z-score (remoção),Nenhum,-0.15051889673139734,0.6215133666992188
 0.2,Regressão Linear,IQR (remoção),Nenhum,-7.029323651011742,1.9073486328125e-06
 0.2,Regressão Linear,Isolation Forest,Nenhum,-4.381603737541683,1.9073486328125e-06
-0.2,Regressão Linear,RobustScaler,Nenhum,1.4210854715202005e-15,0.4645101269441202
+0.2,Regressão Linear,RobustScaler,Nenhum,1.4210854715202005e-15,1.0
 0.2,Regressão Linear,Winsorização,Nenhum,-6.376286069210384,1.9073486328125e-06
 0.2,Regressão Linear,Z-score (remoção),Nenhum,-6.971107401554699,1.9073486328125e-06

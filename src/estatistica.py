@@ -44,7 +44,7 @@ def wilcoxon_contra(df, chaves, metrica, referencia, coluna="estrategia"):
             if estrategia == referencia:
                 continue
             dif = (tabela[estrategia] - tabela[referencia]).dropna()
-            p = 1.0 if (dif == 0).all() else wilcoxon(dif).pvalue
+            p = 1.0 if (dif.abs() < 1e-9).all() else wilcoxon(dif).pvalue
             linhas.append({**dict(zip(chaves, grupo)), coluna: estrategia, "referencia": referencia, "dif_media": dif.mean(), "p_valor": p})
     
     return pd.DataFrame(linhas)
