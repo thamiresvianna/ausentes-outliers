@@ -203,3 +203,44 @@ def grafico_linhas_removidas(outliers, caminho):
     figura.subplots_adjust(bottom=0.28)
     figura.savefig(caminho)
     plt.close(figura)
+
+
+# Função para a construção da figura do cenário combinado (ausentes + outliers)
+def grafico_combinado(combinado, caminho):
+    figura, eixos = plt.subplots(1, 2, figsize=(10, 4.2))
+
+    for i, dataset in enumerate(combinado.dataset.unique()):
+        eixo = eixos[i]
+        dados_dataset = combinado[combinado.dataset == dataset]
+        tarefa = dados_dataset.tarefa.iloc[0]
+        metrica = METRICA[tarefa]
+        dica = "maior é melhor" if tarefa == "clf" else "menor é melhor"
+
+        pipelines = list(dados_dataset.pipeline.unique())
+        modelos = list(dados_dataset.modelo.unique())
+        deslocamento = 0.22
+
+        for k, modelo in enumerate(modelos):
+            grupos = dados_dataset[dados_dataset.modelo == modelo].groupby("pipeline")[metrica]
+            media = grupos.mean().reindex(pipelines)
+            intervalo = (1.96 * grupos.std() / np.sqrt(grupos.count())).reindex(pipelines)
+            y = np.arange(len(pipelines)) + (k - 1) * deslocamento
+            eixo.errorbar(media.values, y, xerr=intervalo.values, fmt=MARCADORES[k], color=PALETA[k], ms=6, lw=1.5, capsize=0, label=modelo)
+
+        eixo.axhspan(-0.5, 0.5, color=GRADE, alpha=0.5, zorder=0)
+        eixo.set_yticks(np.arange(len(pipelines)), pipelines if i == 0 else [""] * len(pipelines))
+        eixo.set_ylim(len(pipelines) - 0.5, -0.5)
+        eixo.grid(axis="y", visible=False)
+        eixo.set_xlabel(f"{metrica} no teste ({dica})")
+        eixo.set_title(dataset, fontweight="bold")
+
+    elementos_legenda, textos_legenda = eixos[0].get_legend_handles_labels()
+    textos_legenda[0] = "Regressão Logística / Linear"
+    figura.legend(elementos_legenda, textos_legenda, loc="lower center", ncol=3, bbox_to_anchor=(0.5, -0.02))
+    figura.suptitle("Cenário combinado: 20% de ausentes (MCAR) + 10% de linhas com outliers\n"
+                    f"(ponto = média de {combinado.repeticao.nunique()} repetições; "
+                    "barra = intervalo de confiança de 95%)", y=1.02)
+    figura.tight_layout()
+    figura.subplots_adjust(bottom=0.2)
+    figura.savefig(caminho)
+    plt.close(figura)
